@@ -1,8 +1,8 @@
 {
   "profile": {
     "name": "Sgh1101",
-    "headline": "AI를 손발처럼 쓰는 앱과 게임을 만듭니다.",
-    "intro": "생각난 건 바로 써 볼 수 있는 물건으로 만들어요. 안드로이드와 갤럭시 워치 앱, 브라우저 게임, 여러 AI 에이전트가 같이 일하는 도구까지. 올해만 GitHub 저장소 50개 넘게 만들었어요.",
+    "headline": "떠오른 생각을, 손에 잡히게.",
+    "intro": "안드로이드와 갤럭시 워치 앱, 브라우저 게임, 여러 AI 에이전트가 함께 일하는 도구를 만들어요. 올해만 GitHub 저장소를 50개 넘게 만들었어요.",
     "skills": ["Android · Kotlin · Java", "Wear OS", "JavaScript · TypeScript", "Three.js", "Python", "Cloudflare Workers", "Vercel", "MCP · AI 에이전트"],
     "links": [{"label": "GitHub", "url": "https://github.com/Sgh1101"}]
   },

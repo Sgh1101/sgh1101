@@ -101,7 +101,7 @@ def index():
     rest.sort(key=lambda p: (not p.get("img"), ORDER.index(p["status"]) if p["status"] in ORDER else 9))
     cats = sorted({p["cat"] for p in rest})
     btn = lambda c, t, on: f'<button type="button" aria-pressed="{"true" if on else "false"}" data-c="{e(c)}">{e(t)}</button>'
-    return head(f'{P["name"]} · 만든 것들', P["headline"]) + f"""
+    return head(f'{P["name"]} · 만든 것들', P["intro"]) + f"""
 <header class="hero">{STAGE}<div class="wrap"><h1>{e(P["headline"])}</h1></div></header>
 <main><section class="band intro"><div class="wrap"><p>{e(P["intro"])}</p></div></section>
 <section class="band" id="work"><div class="wrap"><h2 class="vh">대표작</h2><div class="cards">{"".join(card(p, "wide" if i == 0 else "") for i, p in enumerate(feat))}</div></div></section>
