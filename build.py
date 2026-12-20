@@ -29,8 +29,6 @@ ICONS = {
     "insta-save": '<rect class="b" x="3" y="3" width="18" height="18" rx="5"/><path class="l" d="M12 7v8M8.500 11.800L12 15.300l3.500-3.500"/>',
     "x-downloader": '<circle class="b" cx="12" cy="10" r="8"/><path d="M10 6.500l5.500 3.500-5.500 3.500z"/><path class="l" d="M6 21.500h12"/>',
     "agentnest": '<path class="l b2" d="M12 6L5.500 17h13z"/><circle cx="12" cy="6" r="3.400"/><circle cx="5.500" cy="17" r="3.400"/><circle cx="18.500" cy="17" r="3.400"/>',
-    "watch-wordbook": '<path class="b" d="M8 1.500h8l1 5H7zM7 17.500h10l-1 5H8z"/><circle class="b" cx="12" cy="12" r="7.500"/><path class="l" d="M9 15.200l3-7 3 7M10.100 13h3.800"/>',
-    "brawl-arena": '<circle class="b" cx="12" cy="12" r="10"/><path class="l" d="M12 4.500v1M12 18.500v1M4.500 12h1M18.500 12h1"/><circle cx="12" cy="12" r="4.200"/>',
 }
 
 
