@@ -43,7 +43,7 @@ def head(title, desc):
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">
 {FONT}<link rel="stylesheet" href="/style.css"></head><body>
 <nav class="bar" aria-label="사이트"><div class="wrap"><a class="brand" href="/">{e(P["name"])}</a>
-<a href="/#work">대표작</a><a href="/#more">더 보기</a><a href="/#skills">기술</a></div></nav>"""
+<a href="/#work">메인 작업</a><a href="/#more">더 보기</a><a href="/#skills">기술</a></div></nav>"""
 
 
 FOOT = f"""<footer><div class="wrap"><span>{e(P["name"])}</span><a href="/">모든 작품</a><a href="{GH}" rel="noopener">GitHub</a></div></footer>"""
@@ -102,8 +102,8 @@ def index():
     return head(f'{P["name"]} · 만든 것들', P["intro"]) + f"""
 <header class="hero">{STAGE}<div class="wrap"><h1>{e(P["headline"])}</h1></div></header>
 <main><section class="band intro"><div class="wrap"><p>{e(P["intro"])}</p></div></section>
-<section class="band" id="work"><div class="wrap"><h2 class="vh">대표작</h2><div class="cards">{"".join(card(p, "wide" if i == 0 else "") for i, p in enumerate(feat))}</div></div></section>
-<section class="band alt" id="more"><div class="wrap"><h2>더 만든 것들</h2><p class="sub">대표작 말고도 {len(rest)}개가 더 있어요. 분류별로 골라 볼 수 있어요.</p>
+<section class="band" id="work"><div class="wrap"><h2>메인 작업</h2><p class="sub">지금 가장 공들여 만들고 있는 세 가지예요.</p><div class="cards">{"".join(card(p, "wide" if i == 0 else "") for i, p in enumerate(feat))}</div></div></section>
+<section class="band alt" id="more"><div class="wrap"><h2>더 만든 것들</h2><p class="sub">메인 작업 말고도 {len(rest)}개가 더 있어요. 분류별로 골라 볼 수 있어요.</p>
 <div class="filters" role="group" aria-label="분류">{btn("", "전체", True)}{"".join(btn(c, c, False) for c in cats)}</div>
 <div class="cards" id="grid">{"".join(card(p) for p in rest)}</div></div></section>
 <section class="band" id="skills"><div class="wrap"><h2>주로 쓰는 기술</h2><ul class="skills">{li(P["skills"])}</ul>
