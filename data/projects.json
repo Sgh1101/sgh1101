@@ -1,26 +1,14 @@
 {
   "profile": {
     "name": "Sgh1101",
-    "headline": "AI를 손발처럼 쓰는 앱과 게임을 만듭니다.",
-    "intro": "생각난 건 바로 써 볼 수 있는 물건으로 만들어요. 안드로이드와 갤럭시 워치 앱, 브라우저 게임, 여러 AI 에이전트가 같이 일하는 도구까지. 올해만 GitHub 저장소 50개 넘게 만들었어요.",
+    "headline": "떠오른 생각을, 손에 잡히게.",
+    "intro": "안드로이드와 갤럭시 워치 앱, 브라우저 게임, 여러 AI 에이전트가 함께 일하는 도구를 만들어요. 올해만 GitHub 저장소를 50개 넘게 만들었어요.",
     "skills": ["Android · Kotlin · Java", "Wear OS", "JavaScript · TypeScript", "Three.js", "Python", "Cloudflare Workers", "Vercel", "MCP · AI 에이전트"],
     "links": [{"label": "GitHub", "url": "https://github.com/Sgh1101"}]
   },
   "projects": [
     {
-      "slug": "mano", "name": "마노", "en": "Mano", "featured": true,
-      "cat": "AI", "status": "거의 완성", "date": "2026-12-17", "color": ["#34c759", "#0a8f5a"],
-      "tagline": "집에 노는 안드로이드 공기계를 AI 비서의 손발로.",
-      "about": "AI 비서한테 \"쇼핑앱에서 물티슈 주문해 줘\"라고 하면 앱 전용 화면이나 로그인 때문에 자주 막혀요. 마노는 AI가 집에 있는 공기계 화면을 직접 보고 눌러서 사람이 폰을 쓰듯 일을 끝내게 해 줘요. Claude, ChatGPT처럼 MCP를 지원하는 비서는 주소만 붙여 넣으면 연결되고, 나머지는 REST API로 붙어요.",
-      "features": ["화면 읽기 · 탭 · 입력 · 스크롤 · 앱 열기 등 AI가 쓰는 도구 10여 종", "결제·주문·송금 버튼과 본인인증 화면에서는 멈추고 주인 폰으로 승인 요청", "비밀번호·PIN 입력은 AI가 아예 못 하게 차단", "승인 뒤에도 화면을 다시 확인해서 같은 버튼일 때만 누름", "공기계 여러 대를 한 계정에 연결하고 화면을 따로 보기"],
-      "how": "AI 비서 → (MCP/REST) → 내 Cloudflare 서버(무료) → (WebSocket) → 집 공기계의 마노 앱. 판단은 공기계 안에서 해서 서버나 AI가 속여도 폰이 거절해요.",
-      "done": ["Cloudflare 무료 요금제로 도는 서버와 안드로이드 앱", "결제·인증 승인과 비밀번호 차단 안전장치", "여러 공기계 연결과 기기별 실시간 화면 카드", "관리 페이지에서 공기계 → AI → 알림 3단계로 혼자 설정 끝내기 (12/17)", "앱 첫 화면을 설정 순서대로, 큰 '다음' 버튼 하나로 정리 (12/17)"],
-      "todo": ["Play 스토어 출시 준비"],
-      "tags": ["Android", "Kotlin", "Cloudflare Workers", "MCP", "WebSocket"],
-      "site": "", "repo": ""
-    },
-    {
-      "slug": "13", "name": "13", "mark": "13", "en": "브라우저 5대5 전술 FPS", "featured": true,
+      "slug": "13", "img": "13 첫 화면과 위에서 내려다본 포구 맵", "name": "13", "mark": "13", "en": "브라우저 5대5 전술 FPS", "featured": true,
       "cat": "게임", "status": "거의 완성", "date": "2026-12-14", "color": ["#ff375f", "#8e1d3b"],
       "tagline": "설치 없이 브라우저에서 바로 하는 5대5 공격·수비 전술 FPS.",
       "about": "공격팀은 스파이크를 설치하고 수비팀은 막거나 해제하는 라운드제 FPS예요. 요원마다 능력이 다르고, 친구와 P2P로 붙거나 빈자리를 AI 봇으로 채워 바로 시작할 수 있어요. 총, 칼, 맵, 효과음까지 이 게임을 위해 직접 만들었어요.",
@@ -32,7 +20,19 @@
       "site": "https://13fps.xyz", "repo": ""
     },
     {
-      "slug": "atrium", "name": "아트리움", "en": "Atrium", "featured": true,
+      "slug": "mano", "img": "공기계에서 AI 대기 상태를 보여 주는 마노 앱 화면", "name": "마노", "en": "Mano", "featured": true,
+      "cat": "AI", "status": "거의 완성", "date": "2026-12-17", "color": ["#34c759", "#0a8f5a"],
+      "tagline": "집에 노는 안드로이드 공기계를 AI 비서의 손발로.",
+      "about": "AI 비서한테 \"쇼핑앱에서 물티슈 주문해 줘\"라고 하면 앱 전용 화면이나 로그인 때문에 자주 막혀요. 마노는 AI가 집에 있는 공기계 화면을 직접 보고 눌러서 사람이 폰을 쓰듯 일을 끝내게 해 줘요. Claude, ChatGPT처럼 MCP를 지원하는 비서는 주소만 붙여 넣으면 연결되고, 나머지는 REST API로 붙어요.",
+      "features": ["화면 읽기 · 탭 · 입력 · 스크롤 · 앱 열기 등 AI가 쓰는 도구 10여 종", "결제·주문·송금 버튼과 본인인증 화면에서는 멈추고 주인 폰으로 승인 요청", "비밀번호·PIN 입력은 AI가 아예 못 하게 차단", "승인 뒤에도 화면을 다시 확인해서 같은 버튼일 때만 누름", "공기계 여러 대를 한 계정에 연결하고 화면을 따로 보기"],
+      "how": "AI 비서 → (MCP/REST) → 내 Cloudflare 서버(무료) → (WebSocket) → 집 공기계의 마노 앱. 판단은 공기계 안에서 해서 서버나 AI가 속여도 폰이 거절해요.",
+      "done": ["Cloudflare 무료 요금제로 도는 서버와 안드로이드 앱", "결제·인증 승인과 비밀번호 차단 안전장치", "여러 공기계 연결과 기기별 실시간 화면 카드", "관리 페이지에서 공기계 → AI → 알림 3단계로 혼자 설정 끝내기 (12/17)", "앱 첫 화면을 설정 순서대로, 큰 '다음' 버튼 하나로 정리 (12/17)"],
+      "todo": ["Play 스토어 출시 준비"],
+      "tags": ["Android", "Kotlin", "Cloudflare Workers", "MCP", "WebSocket"],
+      "site": "", "repo": ""
+    },
+    {
+      "slug": "atrium", "img": "일정 · 돈 · 에이전트 상태를 한눈에 보여 주는 아트리움 홈 화면", "name": "아트리움", "en": "Atrium", "featured": true,
       "cat": "AI", "status": "거의 완성", "date": "2026-12-20", "color": ["#5e5ce6", "#2c2a8f"],
       "tagline": "AI 에이전트를 골라 끼우며 일정 · 돈 · 알림을 한곳에서.",
       "about": "chattttt에서 얻은 경험으로 만든 후속작이에요. 일정 비서, 가계부 비서, 알림 정리 같은 에이전트를 추가하고 바꾸고 끊을 수 있고, 각 에이전트가 무엇을 볼 수 있는지는 내가 영역별로 정해요. 송금·결제·메일 보내기처럼 바깥에 영향을 주는 행동은 하지 않아요.",
@@ -56,7 +56,7 @@
       "site": "", "repo": ""
     },
     {
-      "slug": "donghae-mc", "name": "동해 마인크래프트", "en": "서버 · 허브 · 관리실",
+      "slug": "donghae-mc", "img": "동해 마인크래프트 공식 허브 첫 화면", "name": "동해 마인크래프트", "en": "서버 · 허브 · 관리실",
       "cat": "마인크래프트", "status": "사용 중", "date": "2026-12-19", "color": ["#30b04a", "#5b3a1e"],
       "tagline": "직접 운영하는 마인크래프트 서버와 그 주변 웹사이트들.",
       "about": "야생 · 크리에이티브 · 베드워즈 같은 모드를 돌리는 서버를 운영하고, 접속 안내와 공지를 담은 공식 허브, AI에게 채팅으로 관리 일을 맡기는 관리실까지 직접 만들었어요. 게임 안에는 플레이어를 돕는 AI 친구와 베드워즈 AI 플레이어도 넣고 있어요.",
@@ -89,10 +89,10 @@
       "done": ["Windows 설치 프로그램과 다운로드 사이트", "블루투스 마우스 설정 단계별 기록과 진단"],
       "todo": [],
       "tags": ["Kotlin", "Android", "Wear OS", "Accessibility"],
-      "site": "", "repo": ""
+      "site": "", "repo": "https://github.com/Sgh1101/finger"
     },
     {
-      "slug": "wifi-scan", "name": "와이파이 비추기", "en": "Wi-Fi Scan",
+      "slug": "wifi-scan", "img": "와이파이 스티커를 비춰 이름과 비밀번호를 읽는 화면 소개 그림", "name": "와이파이 비추기", "en": "Wi-Fi Scan",
       "cat": "앱", "status": "완성", "date": "2026-10-06", "color": ["#64d2ff", "#0071a4"],
       "tagline": "카페 와이파이 스티커를 비추면 바로 연결.",
       "about": "와이파이 스티커나 안내문을 카메라로 비추면 이름과 비밀번호를 읽어서 저장하고 연결해 줘요. 글자 인식은 인터넷 없이 폰 안에서만 하고, 비밀번호는 밖으로 보내지 않아요.",
@@ -101,7 +101,7 @@
       "done": ["비밀번호가 보이는 화면엔 광고 없이, 배너 광고 1개만", "Play 스토어 필수 기능 정리"],
       "todo": ["Play 스토어 출시"],
       "tags": ["Kotlin", "Android", "ML Kit", "CameraX"],
-      "site": "", "repo": ""
+      "site": "", "repo": "https://github.com/Sgh1101/wifi"
     },
     {
       "slug": "alram-mail", "name": "Alram Mail", "en": "알림을 메일로",
@@ -150,30 +150,6 @@
       "todo": ["1단계 구현 마무리"],
       "tags": ["Rust", "Android", "Claude Code", "Codex"],
       "site": "", "repo": "https://github.com/Sgh1101/agentnest"
-    },
-    {
-      "slug": "watch-wordbook", "name": "워치 단어장", "en": "Watch Wordbook",
-      "cat": "앱", "status": "사용 중", "date": "2026-11-17", "color": ["#30d158", "#1a7a3a"],
-      "tagline": "폰에 넣은 영단어를 워치에서 첫 글자로 찾아보기.",
-      "about": "폰에서 단어를 넣거나 목록을 붙여 넣으면 갤럭시 워치로 바로 보내져요. 워치에서는 알파벳 첫 글자를 고르면 단어와 뜻이 바로 나와요.",
-      "features": ["단어 목록 붙여 넣기와 미리보기", "알파벳 순 자동 정렬", "워치에서 글자 칩 → 단어 목록, 뜻 항상 표시"],
-      "how": "붙여 넣기 인식과 정렬은 순수 Kotlin 모듈로 떼어 시험해요.",
-      "done": ["폰 앱과 워치 앱", "워치에서 첫 글자만 누르면 바로 목록으로 (11/17)"],
-      "todo": [],
-      "tags": ["Kotlin", "Android", "Wear OS"],
-      "site": "", "repo": "https://github.com/Sgh1101/word"
-    },
-    {
-      "slug": "brawl-arena", "name": "Brawl Arena 3v3", "en": "탑뷰 3대3 슈팅",
-      "cat": "게임", "status": "쉬는 중", "date": "2026-10-17", "color": ["#ffd60a", "#ff6b00"],
-      "tagline": "브라우저에서 바로 하는 탑뷰 3대3 슈팅.",
-      "about": "장르만 참고하고 이름 · 캐릭터 · 그림 · 소리는 전부 새로 만든 탑뷰 3대3 게임이에요. PC는 마우스로, 폰은 두 손가락 조이스틱으로 해요.",
-      "features": ["젬 그랩: 젬 10개 모아 15초 버티면 승리", "볼 러시: 3대3 공 게임 모드", "캐릭터 3명(탱커 · 원거리 · 투척)", "모바일 조이스틱과 자동 조준"],
-      "how": "HTML 한 장과 캔버스로 돌아가서 설치가 필요 없어요.",
-      "done": ["1단계: 젬 그랩 · 캐릭터 3명", "볼 러시 모드 추가"],
-      "todo": [],
-      "tags": ["JavaScript", "Canvas", "Vercel"],
-      "site": "https://brawl-hazel-one.vercel.app", "repo": "https://github.com/Sgh1101/brawl"
     }
   ]
 }
