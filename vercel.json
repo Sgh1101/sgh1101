@@ -1,1 +1,4 @@
-{ "cleanUrls": true }
+{
+  "cleanUrls": true,
+  "redirects": [{ "source": "/p/jamkkan", "destination": "/p/talchul", "permanent": true }]
+}
