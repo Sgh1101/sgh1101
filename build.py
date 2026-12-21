@@ -5,6 +5,9 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 D = json.load(open(os.path.join(ROOT, "data", "projects.json"), encoding="utf-8"))
 P, PS = D["profile"], D["projects"]
 GH = P["links"][0]["url"]
+EMAIL_LINK = next((x for x in P["links"] if x["url"].startswith("mailto:")), None)
+EMAIL_ADDR = EMAIL_LINK["url"].removeprefix("mailto:") if EMAIL_LINK else ""
+SITE = "https://sgh1101.vercel.app"
 
 
 def e(s):
@@ -36,17 +39,22 @@ def safe(u):
     return u if u.startswith("https://") else ""
 
 
-def head(title, desc):
+def head(title, desc, path="/", og_img="/img/og.png"):
+    url = SITE + path
+    img_url = SITE + og_img
     return f"""<!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(title)}</title><meta name="description" content="{e(desc)}"><meta name="theme-color" content="#f4f2ed" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#121211" media="(prefers-color-scheme: dark)">
-<meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<meta property="og:type" content="website"><meta property="og:url" content="{e(url)}"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:image" content="{e(img_url)}">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{e(title)}"><meta name="twitter:description" content="{e(desc)}"><meta name="twitter:image" content="{e(img_url)}">
 {FONT}<link rel="stylesheet" href="/style.css"></head><body>
 <nav class="bar" aria-label="사이트"><div class="wrap"><a class="brand" href="/"><b aria-hidden="true"></b>{e(P["name"])}</a>
 <a href="/#work">메인 작업</a><a href="/#more">더 보기</a><a href="/#skills">기술</a></div></nav>"""
 
 
-FOOT = f"""<footer><div class="wrap"><span>{e(P["name"])}</span><a href="/">모든 작품</a><a href="{GH}" rel="noopener">GitHub</a></div></footer>"""
+FOOT_EMAIL = f'<a href="mailto:{e(EMAIL_ADDR)}">{e(EMAIL_ADDR)}</a>' if EMAIL_ADDR else ""
+FOOT = f"""<footer><div class="wrap"><span>{e(P["name"])}</span><a href="/">모든 작품</a><a href="{GH}" rel="noopener">GitHub</a>{FOOT_EMAIL}</div></footer>"""
 
 
 def icon(p):
@@ -91,9 +99,10 @@ def index():
     rest.sort(key=lambda p: (not p.get("img"), ORDER.index(p["status"]) if p["status"] in ORDER else 9))
     cats = sorted({p["cat"] for p in rest})
     btn = lambda c, t, on: f'<button type="button" aria-pressed="{"true" if on else "false"}" data-c="{e(c)}">{e(t)}</button>'
-    return head(f'{P["name"]} · 만든 것들', P["intro"]) + f"""
+    hero_email = f'<a class="btn" href="mailto:{e(EMAIL_ADDR)}">{e(EMAIL_LINK["label"])}</a>' if EMAIL_ADDR else ""
+    return head(f'{P["name"]} · 만든 것들', P["intro"], "/", "/img/og.png") + f"""
 <header class="hero"><div class="wrap"><div class="htx"><p class="now"><i></i>지금 만드는 중 · {e(feat[0]["name"])}</p><h1>{e(P["headline"])}</h1><p class="intro">{e(P["intro"])}</p>
-<div class="links"><a class="btn pri" href="#work">메인 작업 보기</a><a class="btn" href="{GH}" rel="noopener">GitHub</a></div></div>
+<div class="links"><a class="btn pri" href="#work">메인 작업 보기</a><a class="btn" href="{GH}" rel="noopener">GitHub</a>{hero_email}</div></div>
 <div class="desk" aria-hidden="true">{"".join(f'<span class="sh s{i}">{shot(p, False)}</span>' for i, p in enumerate(f for f in feat if f.get("img")))}</div></div></header>
 <main><section class="band" id="work"><div class="wrap">{label("01", "메인 작업")}<h2>지금 가장 공들이는 세 가지</h2><div class="cards">{"".join(card(p, "wide" if i == 0 else "half") for i, p in enumerate(feat))}</div></div></section>
 <section class="band alt" id="more"><div class="wrap">{label("02", "더 만든 것들")}<h2>그 밖에 {len(rest)}개</h2>
@@ -120,7 +129,8 @@ def detail(i, p):
     links = f'<div class="links">{links}</div>' if links else ""
     pic = f'<div class="wrap figure">{shot(p, False)}</div>' if p.get("img") else ""
     todo = f'<ul class="todo">{li(p["todo"])}</ul>' if p["todo"] else '<p class="none">정해진 남은 일이 없어요.</p>'
-    return head(f'{p["name"]} · {P["name"]}', p["tagline"]) + f"""
+    og_img = f'/img/{p["slug"]}.webp' if p.get("img") else "/img/og.png"
+    return head(f'{p["name"]} · {P["name"]}', p["tagline"], f'/p/{p["slug"]}', og_img) + f"""
 <main><header class="phero" style="--a:{a};--b:{b}"><div class="wrap"><a class="back" href="/#work">모든 작품</a><div class="pt">{icon(p)}<div><h1>{e(p["name"])}</h1><p class="en">{e(p["en"])}</p></div></div><p class="lead">{e(p["tagline"])}</p>{links}</div>{pic}</header>
 <section class="band"><div class="wrap read">{label("01", "소개")}<p class="about">{e(p["about"])}</p>
 <dl class="facts"><div><dt>상태</dt><dd>{e(p["status"])}</dd></div><div><dt>마지막 작업</dt><dd>{p["date"].replace("-", ".")}</dd></div><div><dt>분류</dt><dd>{e(p["cat"])}</dd></div></dl></div></section>

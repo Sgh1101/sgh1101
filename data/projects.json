@@ -2,7 +2,7 @@
   "profile": {
     "name": "Sgh1101",
     "headline": "떠오른 생각을, 손에 잡히게.",
-    "intro": "안드로이드와 갤럭시 워치 앱, 브라우저 게임, 여러 AI 에이전트가 함께 일하는 도구를 만들어요. 올해만 GitHub 저장소를 50개 넘게 만들었어요.",
+    "intro": "안드로이드와 갤럭시 워치 앱, 브라우저 게임, 여러 AI 에이전트가 함께 일하는 도구를 만들어요. 올해만 비공개 포함 GitHub 저장소를 50개 넘게 만들었어요.",
     "skills": [
       "Android · Kotlin · Java",
       "Wear OS",
@@ -17,6 +17,10 @@
       {
         "label": "GitHub",
         "url": "https://github.com/Sgh1101"
+      },
+      {
+        "label": "이메일",
+        "url": "mailto:sghj1101@gmail.com"
       }
     ]
   },
