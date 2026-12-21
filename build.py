@@ -22,7 +22,7 @@ ICONS = {
     "atrium": '<path class="b" d="M3 21V11a9 9 0 0 1 18 0v10z"/><path class="b" d="M6.5 21v-9.5a5.500 5.500 0 0 1 11 0V21z"/><path d="M10 21v-8.500a2 2 0 0 1 4 0V21z"/>',
     "chattttt": '<path class="b" d="M6 3h9a4 4 0 0 1 4 4v3a4 4 0 0 1-4 4H8l-4 3v-4.500A4 4 0 0 1 2 10V7a4 4 0 0 1 4-4z"/><path d="M12 9h6a4 4 0 0 1 4 4v1.500a4 4 0 0 1-2 3.400V21l-3.500-2.500H12a4 4 0 0 1-4-4V13a4 4 0 0 1 4-4z"/>',
     "donghae-mc": '<path d="M12 2l9 5-9 5-9-5z"/><path class="b" d="M3 8.500l8.300 4.600V22L3 17.300z"/><path class="b" d="M21 8.500l-8.300 4.600V22l8.300-4.700z"/>',
-    "jamkkan": '<circle class="b" cx="12" cy="12" r="10"/><path d="M8.300 6.500l1.900-.5 1.500 3.300-1.400 1.300a8 8 0 0 0 3.200 3.200l1.300-1.400 3.300 1.500-.5 1.900c-.2.800-.9 1.300-1.700 1.200A9.600 9.600 0 0 1 7.100 8.200c-.1-.8.400-1.500 1.200-1.700z"/>',
+    "talchul": '<path class="l" d="M14.500 3.500a6.500 6.500 0 0 1 6 6M14 7.200a3 3 0 0 1 2.800 2.800"/><path d="M8.300 6.500l1.900-.5 1.500 3.300-1.400 1.300a8 8 0 0 0 3.200 3.200l1.300-1.400 3.300 1.500-.5 1.900c-.2.800-.9 1.300-1.700 1.200A9.600 9.600 0 0 1 7.100 8.200c-.1-.8.400-1.500 1.200-1.700z"/>',
     "finger-remote": '<rect class="b" x="5" y="2" width="14" height="20" rx="3.500"/><path class="l" d="M8.500 9L12 5.500 15.500 9M8.500 15l3.500 3.500 3.500-3.500"/>',
     "wifi-scan": '<path class="l b2" d="M2.500 9.500a13.500 13.500 0 0 1 19 0"/><path class="l" d="M6.300 13.300a8 8 0 0 1 11.400 0"/><circle cx="12" cy="18" r="2"/>',
     "alram-mail": '<rect class="b" x="2" y="6" width="18" height="14" rx="3"/><path class="l" d="M5 10.500l6 4.300 6-4.300"/><circle cx="19" cy="6.500" r="3.500"/>',
@@ -116,7 +116,7 @@ def detail(i, p):
     a, b = p["color"]
     prev, nxt = PS[i - 1], PS[(i + 1) % len(PS)]
     links = "".join(f'<a class="btn{" pri" if k == 0 else ""}" href="{e(u)}" rel="noopener">{t}</a>'
-                    for k, (t, u) in enumerate((t, u) for t, u in [("사이트 열기", safe(p["site"])), ("GitHub 보기", safe(p["repo"]))] if u))
+                    for k, (t, u) in enumerate((t, u) for t, u in [*((f"{t} 받기", safe(u)) for t, u in p.get("downloads", [])), ("릴리스 보기" if p.get("downloads") else "사이트 열기", safe(p["site"])), ("GitHub 보기", safe(p["repo"]))] if u))
     links = f'<div class="links">{links}</div>' if links else ""
     pic = f'<div class="wrap figure">{shot(p, False)}</div>' if p.get("img") else ""
     todo = f'<ul class="todo">{li(p["todo"])}</ul>' if p["todo"] else '<p class="none">정해진 남은 일이 없어요.</p>'
