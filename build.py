@@ -39,10 +39,10 @@ def safe(u):
 def head(title, desc):
     return f"""<!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{e(title)}</title><meta name="description" content="{e(desc)}"><meta name="theme-color" content="#161617">
+<title>{e(title)}</title><meta name="description" content="{e(desc)}"><meta name="theme-color" content="#f4f2ed" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#121211" media="(prefers-color-scheme: dark)">
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">
 {FONT}<link rel="stylesheet" href="/style.css"></head><body>
-<nav class="bar" aria-label="사이트"><div class="wrap"><a class="brand" href="/">{e(P["name"])}</a>
+<nav class="bar" aria-label="사이트"><div class="wrap"><a class="brand" href="/"><b aria-hidden="true"></b>{e(P["name"])}</a>
 <a href="/#work">메인 작업</a><a href="/#more">더 보기</a><a href="/#skills">기술</a></div></nav>"""
 
 
@@ -74,22 +74,14 @@ def shot(p, lazy=True):
 
 
 def card(p, cls=""):
-    top = f'<div class="shot">{shot(p)}</div>' if p.get("img") else icon(p)
+    top = f'<div class="shot">{shot(p)}</div>' if p.get("img") else ""
     cls = " ".join(filter(None, ["card", "pic" if p.get("img") else "", cls]))
-    return f"""<a class="{cls}" data-c="{e(p["cat"])}" href="/p/{p["slug"]}">{top}<div class="tx"><h3>{e(p["name"])}</h3><p>{e(p["tagline"])}</p>
-<span class="st">{e(p["cat"])} · {e(p["status"])}</span><span class="go">자세히 보기</span></div></a>"""
+    return f"""<a class="{cls}" data-c="{e(p["cat"])}" href="/p/{p["slug"]}">{top}<div class="tx"><div class="row">{icon(p)}<span class="st">{e(p["cat"])}<i></i>{e(p["status"])}</span></div><h3>{e(p["name"])}</h3><p>{e(p["tagline"])}</p>
+<span class="go">자세히 보기</span></div></a>"""
 
 
-# 첫 화면의 유리 도형. 작품에서 가져온 조작 요소들: 토글, 슬라이더, 조준점, 워치, 말풍선.
-STAGE = """<div class="stage" aria-hidden="true">
-<svg class="guide" viewBox="0 0 1400 560"><path d="M150 210h330M315 90v240M560 300h280M700 160v280M880 150h420M1125 40v220M60 430h460M1010 400h300M1160 290v230"/>
-<circle cx="315" cy="210" r="112"/><circle cx="255" cy="210" r="52"/><circle cx="375" cy="210" r="52"/><circle cx="700" cy="300" r="122"/><circle cx="1160" cy="410" r="150"/><circle cx="1160" cy="410" r="84"/><circle cx="1215" cy="150" r="86"/></svg>
-<i class="fill tg"></i><i class="glass tgl"></i>
-<i class="fill track"></i><i class="fill blue"></i><i class="glass lens"></i>
-<i class="glass aim"><svg viewBox="0 0 100 100"><path d="M50 14v24M50 62v24M14 50h24M62 50h24"/></svg></i>
-<i class="fill spec"></i><i class="glass bub"></i><i class="glass orb"></i>
-<i class="glass watch"><svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="74"/><path d="M100 100V52M100 100l32 20"/></svg></i>
-<i class="glass edge"></i></div>"""
+def label(n, t):
+    return f'<p class="lab"><span>{n}</span>{t}</p>'
 
 
 def index():
@@ -100,13 +92,14 @@ def index():
     cats = sorted({p["cat"] for p in rest})
     btn = lambda c, t, on: f'<button type="button" aria-pressed="{"true" if on else "false"}" data-c="{e(c)}">{e(t)}</button>'
     return head(f'{P["name"]} · 만든 것들', P["intro"]) + f"""
-<header class="hero">{STAGE}<div class="wrap"><h1>{e(P["headline"])}</h1></div></header>
-<main><section class="band intro"><div class="wrap"><p>{e(P["intro"])}</p></div></section>
-<section class="band" id="work"><div class="wrap"><h2>메인 작업</h2><p class="sub">지금 가장 공들여 만들고 있는 세 가지예요.</p><div class="cards">{"".join(card(p, "wide" if i == 0 else "") for i, p in enumerate(feat))}</div></div></section>
-<section class="band alt" id="more"><div class="wrap"><h2>더 만든 것들</h2><p class="sub">메인 작업 말고도 {len(rest)}개가 더 있어요. 분류별로 골라 볼 수 있어요.</p>
+<header class="hero"><div class="wrap"><div class="htx"><p class="now"><i></i>지금 만드는 중 · {e(feat[0]["name"])}</p><h1>{e(P["headline"])}</h1><p class="intro">{e(P["intro"])}</p>
+<div class="links"><a class="btn pri" href="#work">메인 작업 보기</a><a class="btn" href="{GH}" rel="noopener">GitHub</a></div></div>
+<div class="desk" aria-hidden="true">{"".join(f'<span class="sh s{i}">{shot(p, False)}</span>' for i, p in enumerate(f for f in feat if f.get("img")))}</div></div></header>
+<main><section class="band" id="work"><div class="wrap">{label("01", "메인 작업")}<h2>지금 가장 공들이는 세 가지</h2><div class="cards">{"".join(card(p, "wide" if i == 0 else "half") for i, p in enumerate(feat))}</div></div></section>
+<section class="band alt" id="more"><div class="wrap">{label("02", "더 만든 것들")}<h2>그 밖에 {len(rest)}개</h2>
 <div class="filters" role="group" aria-label="분류">{btn("", "전체", True)}{"".join(btn(c, c, False) for c in cats)}</div>
 <div class="cards" id="grid">{"".join(card(p) for p in rest)}</div></div></section>
-<section class="band" id="skills"><div class="wrap"><h2>주로 쓰는 기술</h2><ul class="skills">{li(P["skills"])}</ul>
+<section class="band" id="skills"><div class="wrap">{label("03", "기술")}<h2>주로 쓰는 것들</h2><ul class="skills">{li(P["skills"])}</ul>
 <a class="go big" href="{GH}" rel="noopener">GitHub에서 코드 보기</a></div></section></main>
 {FOOT}
 <script>{{const f=document.querySelector('.filters');f.addEventListener('click',ev=>{{const b=ev.target.closest('button');if(!b)return;
@@ -128,12 +121,12 @@ def detail(i, p):
     pic = f'<div class="wrap figure">{shot(p, False)}</div>' if p.get("img") else ""
     todo = f'<ul class="todo">{li(p["todo"])}</ul>' if p["todo"] else '<p class="none">정해진 남은 일이 없어요.</p>'
     return head(f'{p["name"]} · {P["name"]}', p["tagline"]) + f"""
-<main><header class="phero{" haspic" if pic else ""}" style="--a:{a};--b:{b}"><div class="wrap">{icon(p)}<h1>{e(p["name"])}</h1><p class="en">{e(p["en"])}</p><p class="lead">{e(p["tagline"])}</p>{links}</div></header>{pic}
-<section class="band"><div class="wrap read"><p class="about">{e(p["about"])}</p>
+<main><header class="phero" style="--a:{a};--b:{b}"><div class="wrap"><a class="back" href="/#work">모든 작품</a><div class="pt">{icon(p)}<div><h1>{e(p["name"])}</h1><p class="en">{e(p["en"])}</p></div></div><p class="lead">{e(p["tagline"])}</p>{links}</div>{pic}</header>
+<section class="band"><div class="wrap read">{label("01", "소개")}<p class="about">{e(p["about"])}</p>
 <dl class="facts"><div><dt>상태</dt><dd>{e(p["status"])}</dd></div><div><dt>마지막 작업</dt><dd>{p["date"].replace("-", ".")}</dd></div><div><dt>분류</dt><dd>{e(p["cat"])}</dd></div></dl></div></section>
-<section class="band alt"><div class="wrap"><h2>주요 기능</h2><ul class="feats">{li(p["features"])}</ul></div></section>
-<section class="band"><div class="wrap read"><h2>어떻게 돌아가나요</h2><p class="body">{e(p["how"])}</p><ul class="tags">{li(p["tags"])}</ul></div></section>
-<section class="band alt"><div class="wrap"><h2>어디까지 왔나요</h2><div class="cols"><div><h3>된 것</h3><ul class="done">{li(p["done"])}</ul></div><div><h3>남은 것</h3>{todo}</div></div></div></section>
+<section class="band alt"><div class="wrap">{label("02", "기능")}<h2>주요 기능</h2><ul class="feats">{li(p["features"])}</ul></div></section>
+<section class="band"><div class="wrap read">{label("03", "구조")}<h2>어떻게 돌아가나요</h2><p class="body">{e(p["how"])}</p><ul class="tags">{li(p["tags"])}</ul></div></section>
+<section class="band alt"><div class="wrap">{label("04", "진행")}<h2>어디까지 왔나요</h2><div class="cols"><div><h3>된 것</h3><ul class="done">{li(p["done"])}</ul></div><div><h3>남은 것</h3>{todo}</div></div></div></section>
 <nav class="pn wrap" aria-label="다른 작품"><a href="/p/{prev["slug"]}"><small>이전 작품</small>{e(prev["name"])}</a><a href="/p/{nxt["slug"]}"><small>다음 작품</small>{e(nxt["name"])}</a></nav></main>
 {FOOT}</body></html>
 """
