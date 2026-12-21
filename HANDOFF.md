@@ -9,7 +9,7 @@ Vercel이 `main` 브랜치를 그대로 배포해요. 빌드 설정은 없고, �
 |---|---|
 | `data/projects.json` | 프로필 문구와 소개할 작품 목록. **고칠 건 거의 다 여기** |
 | `build.py` | json을 읽어 `index.html`과 `p/<slug>.html`을 만들어요 |
-| `style.css` | 디자인(Apple Developer '디자인' 페이지 참고: 밝은 유리 첫 화면 + 검은 본문, 다크 한 가지, Pretendard 웹 글꼴) |
+| `style.css` | 디자인. Apple Developer 디자인 페이지는 '참고'만 함(여백·큰 글씨·작품 화면 위주). 그대로 베끼지 말 것(사용자 요청 12/21). 따뜻한 종이색 바탕 + 주황 포인트, 기기 설정 따라 밝은/어두운 화면, Pretendard + 고정폭 글꼴 라벨 |
 | `img/<slug>.webp` | 작품 화면 그림. 카드에서는 가로 2 : 세로 1로 위쪽부터 보여요 |
 | `index.html`, `p/*.html` | 만들어진 결과물. 손으로 고치지 말고 `python3 build.py`로 다시 만들기 |
 | `README.md` | GitHub 프로필에 뜨는 글. 사이트와 상관없음 |
