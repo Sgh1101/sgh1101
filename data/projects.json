@@ -229,7 +229,7 @@
     {
       "slug": "talchul",
       "name": "탈출콜",
-      "en": "Escape Call · 5.3.1 공개 베타",
+      "en": "Escape Call · 5.3.2 공개 베타",
       "img": "탈출콜 홍보 그림: 폰의 모의 수신 화면과 워치의 20초 예약 화면",
       "cat": "앱",
       "status": "완성",
@@ -252,6 +252,7 @@
       "done": [
         "5.3 공개 배포판: 개인판과 따로 설치되는 공개 앱 ID와 배포 서명",
         "5.3.1: 수화기와 민트색 수신 신호를 합친 새 로고를 폰 · 워치 앱에 적용 (12/21)",
+        "5.3.2: 폰 · 워치 앱 이름을 탈출콜로 바꿔 배포, 5.3.1 위에 덮어 설치 가능 (12/21)",
         "폰 · 워치 APK를 GitHub 릴리스로 배포, SHA-256 체크섬 제공",
         "자동 시험 30개와 로그인 없이 받는 다운로드 확인"
       ],
@@ -264,16 +265,16 @@
         "Wear OS",
         "Data Layer"
       ],
-      "site": "https://github.com/Sgh1101/jamkkan-public/releases/tag/v5.3.1",
+      "site": "https://github.com/Sgh1101/jamkkan-public/releases/tag/v5.3.2",
       "repo": "https://github.com/Sgh1101/jamkkan-public",
       "downloads": [
         [
           "폰 APK",
-          "https://github.com/Sgh1101/jamkkan-public/releases/download/v5.3.1/talchul-5.3.1-phone.apk"
+          "https://github.com/Sgh1101/jamkkan-public/releases/download/v5.3.2/talchul-5.3.2-phone.apk"
         ],
         [
           "워치 APK",
-          "https://github.com/Sgh1101/jamkkan-public/releases/download/v5.3.1/talchul-5.3.1-wear.apk"
+          "https://github.com/Sgh1101/jamkkan-public/releases/download/v5.3.2/talchul-5.3.2-wear.apk"
         ]
       ]
     },
