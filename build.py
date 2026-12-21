@@ -121,6 +121,16 @@ def li(xs):
     return "".join(f"<li>{e(x)}</li>" for x in xs)
 
 
+def paras(s):
+    return "".join(f'<p class="about">{e(x)}</p>' for x in s.split("\n\n"))
+
+
+def how_to(p, num):
+    if not p.get("steps"):
+        return ""
+    return f'<section class="band"><div class="wrap read">{num("사용법")}<h2>이렇게 써요</h2><ol class="steps">{li(p["steps"])}</ol></div></section>'
+
+
 def detail(i, p):
     a, b = p["color"]
     prev, nxt = PS[i - 1], PS[(i + 1) % len(PS)]
@@ -129,14 +139,18 @@ def detail(i, p):
     links = f'<div class="links">{links}</div>' if links else ""
     pic = f'<div class="wrap figure">{shot(p, False)}</div>' if p.get("img") else ""
     todo = f'<ul class="todo">{li(p["todo"])}</ul>' if p["todo"] else '<p class="none">정해진 남은 일이 없어요.</p>'
+    num = lambda t, c=iter(range(1, 9)): label(f"{next(c):02d}", t)
+    when = f'<h3 class="mini">이럴 때 좋아요</h3><ul class="dots">{li(p["when"])}</ul>' if p.get("when") else ""
+    notes = f'<h3 class="mini">알아 두세요</h3><ul class="dots">{li(p["notes"])}</ul>' if p.get("notes") else ""
     og_img = f'/img/{p["slug"]}.webp' if p.get("img") else "/img/og.png"
     return head(f'{p["name"]} · {P["name"]}', p["tagline"], f'/p/{p["slug"]}', og_img) + f"""
 <main><header class="phero" style="--a:{a};--b:{b}"><div class="wrap"><a class="back" href="/#work">모든 작품</a><div class="pt">{icon(p)}<div><h1>{e(p["name"])}</h1><p class="en">{e(p["en"])}</p></div></div><p class="lead">{e(p["tagline"])}</p>{links}</div>{pic}</header>
-<section class="band"><div class="wrap read">{label("01", "소개")}<p class="about">{e(p["about"])}</p>
+<section class="band"><div class="wrap read">{num("소개")}{paras(p["about"])}{when}
 <dl class="facts"><div><dt>상태</dt><dd>{e(p["status"])}</dd></div><div><dt>마지막 작업</dt><dd>{p["date"].replace("-", ".")}</dd></div><div><dt>분류</dt><dd>{e(p["cat"])}</dd></div></dl></div></section>
-<section class="band alt"><div class="wrap">{label("02", "기능")}<h2>주요 기능</h2><ul class="feats">{li(p["features"])}</ul></div></section>
-<section class="band"><div class="wrap read">{label("03", "구조")}<h2>어떻게 돌아가나요</h2><p class="body">{e(p["how"])}</p><ul class="tags">{li(p["tags"])}</ul></div></section>
-<section class="band alt"><div class="wrap">{label("04", "진행")}<h2>어디까지 왔나요</h2><div class="cols"><div><h3>된 것</h3><ul class="done">{li(p["done"])}</ul></div><div><h3>남은 것</h3>{todo}</div></div></div></section>
+<section class="band alt"><div class="wrap">{num("기능")}<h2>주요 기능</h2><ul class="feats">{li(p["features"])}</ul></div></section>
+{how_to(p, num)}
+<section class="band"><div class="wrap read">{num("구조")}<h2>어떻게 돌아가나요</h2><p class="body">{e(p["how"])}</p><ul class="tags">{li(p["tags"])}</ul>{notes}</div></section>
+<section class="band alt"><div class="wrap">{num("진행")}<h2>어디까지 왔나요</h2><div class="cols"><div><h3>된 것</h3><ul class="done">{li(p["done"])}</ul></div><div><h3>남은 것</h3>{todo}</div></div></div></section>
 <nav class="pn wrap" aria-label="다른 작품"><a href="/p/{prev["slug"]}"><small>이전 작품</small>{e(prev["name"])}</a><a href="/p/{nxt["slug"]}"><small>다음 작품</small>{e(nxt["name"])}</a></nav></main>
 {FOOT}</body></html>
 """
