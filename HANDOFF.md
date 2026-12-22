@@ -16,7 +16,7 @@ Vercel이 `main` 브랜치를 그대로 배포해요. 빌드 설정은 없고, �
 
 작품 하나의 칸: `slug`(주소 /p/<slug>), `name`, `en`(부제), `img`(화면 그림 설명글. 쓰면 `img/<slug>.webp`가 있어야 해요. 없으면 아이콘이 나와요), `mark`(`build.py`의 `ICONS`에 그린 아이콘이 없을 때 쓰는 글자), `featured`(대표작),
 `cat`, `status`(사용 중 · 거의 완성 · 개발 중 · 완성 · 쉬는 중 · 중단), `date`(마지막 작업일), `color`(그라데이션 두 색),
-`tagline`(한 줄), `about`(소개), `features`(기능), `how`(동작 원리), `done`(된 것), `todo`(남은 것), `tags`, `site`, `repo`.
+`tagline`(한 줄), `about`(소개. 빈 줄로 문단을 나눠요), `when`(이럴 때 좋아요), `steps`(이렇게 써요), `notes`(알아 두세요. 이 셋은 없으면 안 나와요), `features`(기능), `how`(동작 원리), `done`(된 것), `todo`(남은 것), `tags`, `site`, `repo`.
 
 ## 정해 둔 것 (바꾸려면 사용자에게 물어보기)
 
