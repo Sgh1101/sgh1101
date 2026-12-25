@@ -24,7 +24,7 @@ ICONS = {
     "13": '<circle class="b" cx="12" cy="12" r="8.5"/><path class="l" d="M12 2v6M12 16v6M2 12h6M16 12h6"/><circle cx="12" cy="12" r="1.6"/>',
     "atrium": '<path class="b" d="M3 21V11a9 9 0 0 1 18 0v10z"/><path class="b" d="M6.5 21v-9.5a5.500 5.500 0 0 1 11 0V21z"/><path d="M10 21v-8.500a2 2 0 0 1 4 0V21z"/>',
     "chattttt": '<path class="b" d="M6 3h9a4 4 0 0 1 4 4v3a4 4 0 0 1-4 4H8l-4 3v-4.500A4 4 0 0 1 2 10V7a4 4 0 0 1 4-4z"/><path d="M12 9h6a4 4 0 0 1 4 4v1.500a4 4 0 0 1-2 3.400V21l-3.500-2.500H12a4 4 0 0 1-4-4V13a4 4 0 0 1 4-4z"/>',
-    "donghae-mc": '<path d="M12 2l9 5-9 5-9-5z"/><path class="b" d="M3 8.500l8.300 4.600V22L3 17.300z"/><path class="b" d="M21 8.500l-8.300 4.600V22l8.300-4.700z"/>',
+    "gh-mc": '<path d="M12 2l9 5-9 5-9-5z"/><path class="b" d="M3 8.500l8.300 4.600V22L3 17.300z"/><path class="b" d="M21 8.500l-8.300 4.600V22l8.300-4.700z"/>',
     "talchul": '<path class="l" d="M14.500 3.500a6.500 6.500 0 0 1 6 6M14 7.200a3 3 0 0 1 2.800 2.800"/><path d="M8.300 6.500l1.900-.5 1.500 3.300-1.400 1.300a8 8 0 0 0 3.200 3.200l1.300-1.400 3.300 1.500-.5 1.900c-.2.800-.9 1.300-1.700 1.200A9.600 9.600 0 0 1 7.100 8.200c-.1-.8.400-1.500 1.200-1.700z"/>',
     "finger-remote": '<rect class="b" x="5" y="2" width="14" height="20" rx="3.500"/><path class="l" d="M8.500 9L12 5.500 15.500 9M8.500 15l3.500 3.500 3.500-3.500"/>',
     "wifi-scan": '<path class="l b2" d="M2.500 9.500a13.500 13.500 0 0 1 19 0"/><path class="l" d="M6.300 13.300a8 8 0 0 1 11.400 0"/><circle cx="12" cy="18" r="2"/>',
@@ -33,6 +33,8 @@ ICONS = {
     "x-downloader": '<circle class="b" cx="12" cy="10" r="8"/><path d="M10 6.500l5.500 3.500-5.500 3.500z"/><path class="l" d="M6 21.500h12"/>',
     "snapcam": '<rect class="b" x="2.5" y="5.5" width="13.5" height="13" rx="3"/><path class="b" d="M16 10l5.5-3v10L16 14z"/><circle cx="9.25" cy="12" r="2.6"/>',
     "yt-studio": '<rect class="b" x="2.5" y="4" width="19" height="14" rx="4"/><path d="M10 8.2L15.5 11L10 13.8z"/><path class="l" d="M7 21h10"/>',
+    "swift-finder": '<path class="b" d="M2.500 7a2.500 2.500 0 0 1 2.500-2.500h4l2 2.500h8A2.500 2.500 0 0 1 21.500 9.500V17a2.500 2.500 0 0 1-2.500 2.500H5A2.500 2.500 0 0 1 2.500 17z"/><path d="M13 9l-4.500 5h3l-1 4 4.500-5h-3z"/>',
+    "airzip": '<rect class="b" x="4" y="2.500" width="16" height="19" rx="3.500"/><path class="l" d="M12 3v2M12 7v2M12 11v2"/><rect x="10" y="14" width="4" height="5" rx="1.300"/>',
     "agentnest": '<path class="l b2" d="M12 6L5.500 17h13z"/><circle cx="12" cy="6" r="3.400"/><circle cx="5.500" cy="17" r="3.400"/><circle cx="18.500" cy="17" r="3.400"/>',
 }
 
@@ -52,7 +54,7 @@ def head(title, desc, path="/", og_img="/img/og.png"):
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{e(title)}"><meta name="twitter:description" content="{e(desc)}"><meta name="twitter:image" content="{e(img_url)}">
 {FONT}<link rel="stylesheet" href="/style.css"></head><body>
 <nav class="bar" aria-label="사이트"><div class="wrap"><a class="brand" href="/"><b aria-hidden="true"></b>{e(P["name"])}</a>
-<a href="/#work">메인 작업</a><a href="/#more">더 보기</a><a href="/#skills">기술</a></div></nav>"""
+<a href="/#about">소개</a><a href="/#work">메인 작업</a><a href="/#more">더 보기</a><a href="/#skills">기술</a></div></nav>"""
 
 
 FOOT_EMAIL = f'<a href="mailto:{e(EMAIL_ADDR)}">{e(EMAIL_ADDR)}</a>' if EMAIL_ADDR else ""
@@ -101,6 +103,12 @@ def label(n, t):
     return f'<p class="lab"><span>{n}</span>{t}</p>'
 
 
+def about():
+    a = P["about"]
+    pts = "".join(f"<li><b>{e(t)}</b>{e(x)}</li>" for t, x in a["points"])
+    return f'''<section class="band alt" id="about"><div class="wrap">{label("01", "소개")}<div class="me"><div><h2>{e(a["title"])}</h2>{paras(a["text"])}</div><ul class="pts">{pts}</ul></div></div></section>'''
+
+
 def index():
     feat = [p for p in PS if p.get("featured")]
     rest = [p for p in PS if not p.get("featured")]
@@ -113,11 +121,11 @@ def index():
 <header class="hero"><div class="wrap"><div class="htx"><p class="now"><i></i>지금 만드는 중 · {e(feat[0]["name"])}</p><h1>{e(P["headline"])}</h1><p class="intro">{e(P["intro"])}</p>
 <div class="links"><a class="btn pri" href="#work">메인 작업 보기</a><a class="btn" href="{GH}" rel="noopener">GitHub</a>{hero_email}</div></div>
 <div class="desk" aria-hidden="true">{"".join(f'<span class="sh s{i}">{shot(p, False)}</span>' for i, p in enumerate(f for f in feat if f.get("img")))}</div></div></header>
-<main><section class="band" id="work"><div class="wrap">{label("01", "메인 작업")}<h2>지금 가장 공들이는 세 가지</h2><div class="cards">{"".join(card(p, "wide" if i == 0 else "half") for i, p in enumerate(feat))}</div></div></section>
-<section class="band alt" id="more"><div class="wrap">{label("02", "더 만든 것들")}<h2>그 밖에 {len(rest)}개</h2>
+<main>{about()}<section class="band" id="work"><div class="wrap">{label("02", "메인 작업")}<h2>지금 가장 공들이는 세 가지</h2><div class="cards">{"".join(card(p, "wide" if i == 0 else "half") for i, p in enumerate(feat))}</div></div></section>
+<section class="band alt" id="more"><div class="wrap">{label("03", "더 만든 것들")}<h2>그 밖에 {len(rest)}개</h2>
 <div class="filters" role="group" aria-label="분류">{btn("", "전체", True)}{"".join(btn(c, c, False) for c in cats)}</div>
 <div class="cards" id="grid">{"".join(card(p) for p in rest)}</div></div></section>
-<section class="band" id="skills"><div class="wrap">{label("03", "기술")}<h2>주로 쓰는 것들</h2><ul class="skills">{li(P["skills"])}</ul>
+<section class="band" id="skills"><div class="wrap">{label("04", "기술")}<h2>주로 쓰는 것들</h2><ul class="skills">{li(P["skills"])}</ul>
 <a class="go big" href="{GH}" rel="noopener">GitHub에서 코드 보기</a></div></section></main>
 {FOOT}
 <script>{{const f=document.querySelector('.filters');f.addEventListener('click',ev=>{{const b=ev.target.closest('button');if(!b)return;
