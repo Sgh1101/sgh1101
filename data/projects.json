@@ -855,6 +855,7 @@
     },
     {
       "slug": "swift-finder",
+      "img": "SwiftFinder 메인 화면: 3단 레이아웃, 번개 검색, 저장 공간 분석, USB 스마트폰 연결",
       "name": "SwiftFinder",
       "en": "초경량 Windows 파일 탐색기",
       "cat": "도구",
