@@ -84,10 +84,17 @@ def shot(p, lazy=True):
 
 
 def card(p, cls=""):
-    top = f'<div class="shot">{shot(p)}</div>' if p.get("img") else ""
+    top = f'<a class="shot" href="/p/{p["slug"]}" tabindex="-1" aria-hidden="true">{shot(p)}</a>' if p.get("img") else ""
     cls = " ".join(filter(None, ["card", "pic" if p.get("img") else "", cls]))
-    return f"""<a class="{cls}" data-c="{e(p["cat"])}" href="/p/{p["slug"]}">{top}<div class="tx"><div class="row">{icon(p)}<span class="st">{e(p["cat"])}<i></i>{e(p["status"])}</span></div><h3>{e(p["name"])}</h3><p>{e(p["tagline"])}</p>
-<span class="go">자세히 보기</span></div></a>"""
+    dls = [(t, safe(u)) for t, u in p.get("downloads", []) if safe(u)]
+    dl_html = ""
+    if dls:
+        btns = "".join(
+            f'<a class="dl-btn" href="{e(u)}" download rel="noopener">↓ {e(t)}</a>'
+            for t, u in dls
+        )
+        dl_html = f'<div class="dl-row">{btns}</div>'
+    return f"""<article class="{cls}" data-c="{e(p["cat"])}">{top}<div class="tx"><a class="card-main" href="/p/{p["slug"]}"><div class="row">{icon(p)}<span class="st">{e(p["cat"])}<i></i>{e(p["status"])}</span></div><h3>{e(p["name"])}</h3><p>{e(p["tagline"])}</p></a>{dl_html}<a class="go" href="/p/{p["slug"]}">자세히 보기</a></div></article>"""
 
 
 def label(n, t):
@@ -136,8 +143,12 @@ def how_to(p, num):
 def detail(i, p):
     a, b = p["color"]
     prev, nxt = PS[i - 1], PS[(i + 1) % len(PS)]
-    links = "".join(f'<a class="btn{" pri" if k == 0 else ""}" href="{e(u)}" rel="noopener">{t}</a>'
-                    for k, (t, u) in enumerate((t, u) for t, u in [*((f"{t} 받기", safe(u)) for t, u in p.get("downloads", [])), ("릴리스 보기" if p.get("downloads") else "사이트 열기", safe(p["site"])), ("GitHub 보기", safe(p["repo"]))] if u))
+    links = "".join(f'<a class="btn{" pri" if k == 0 else ""}" href="{e(u)}"{" download" if is_dl else ""} rel="noopener">{t}</a>'
+                    for k, (t, u, is_dl) in enumerate((t, u, is_dl) for t, u, is_dl in [
+                        *((f"↓ {t} 바로 받기", safe(u), True) for t, u in p.get("downloads", [])),
+                        ("릴리스 보기" if p.get("downloads") else "사이트 열기", safe(p["site"]), False),
+                        ("GitHub 보기", safe(p["repo"]), False),
+                    ] if u))
     links = f'<div class="links">{links}</div>' if links else ""
     pic = f'<div class="wrap figure">{shot(p, False)}</div>' if p.get("img") else ""
     todo = f'<ul class="todo">{li(p["todo"])}</ul>' if p["todo"] else '<p class="none">정해진 남은 일이 없어요.</p>'
