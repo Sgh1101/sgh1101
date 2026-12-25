@@ -148,3 +148,13 @@ footer span{margin-right:auto;font-weight:700;color:var(--ink)}footer a{color:va
 @media(max-width:640px){.bar .wrap{gap:0}.bar a{padding:0 9px;font-size:14px}.bar .brand{margin-left:-9px}
 .desk{height:62vw}.sh{width:62%}.s0{left:19%;top:16%;width:62%}.s2{top:30%}
 .pt{gap:16px}.phero .ic{width:72px;height:72px;border-radius:18px}.pn a{font-size:17px;padding:16px 18px}}
+
+/* 나 소개 */
+.me{display:grid;grid-template-columns:1fr 1fr;gap:40px clamp(32px,5vw,72px);align-items:start}
+.me .about{margin:22px 0 0;font-size:18px;line-height:1.75;text-wrap:pretty}
+.pts{list-style:none;margin:22px 0 0;padding:0}
+.pts li{padding:18px 0;border-top:1px solid var(--line);color:var(--mute);line-height:1.6}
+.pts li:first-child{border-top:0;padding-top:0}
+.pts b{display:block;color:var(--ink);font-size:18px;margin-bottom:4px}
+@media(max-width:860px){.me{grid-template-columns:1fr;gap:28px}}
+@media(max-width:640px){.bar a[href="/#skills"]{display:none}}

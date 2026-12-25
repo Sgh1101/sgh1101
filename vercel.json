@@ -1,4 +1,15 @@
 {
   "cleanUrls": true,
-  "redirects": [{ "source": "/p/jamkkan", "destination": "/p/talchul", "permanent": true }]
+  "redirects": [
+    {
+      "source": "/p/jamkkan",
+      "destination": "/p/talchul",
+      "permanent": true
+    },
+    {
+      "source": "/p/donghae-mc",
+      "destination": "/p/gh-mc",
+      "permanent": true
+    }
+  ]
 }
