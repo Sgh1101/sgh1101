@@ -1,0 +1,64 @@
+<svg width="430" height="222" viewBox="0 0 430 222" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cardBg_swift" x1="0" y1="0" x2="430" y2="222" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#141720"/>
+      <stop offset="100%" stop-color="#101219"/>
+    </linearGradient>
+    <radialGradient id="glow_swift" cx="14%" cy="14%" r="65%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ico_swift" x1="0" y1="0" x2="52" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="430" height="222" rx="20" fill="url(#cardBg_swift)"/>
+  <rect width="430" height="222" rx="20" fill="url(#glow_swift)"/>
+  <rect x="0.75" y="0.75" width="428.5" height="220.5" rx="19.25" stroke="rgba(255,255,255,0.12)" stroke-width="1.5"/>
+
+  <!-- App Icon Squircle -->
+  <g transform="translate(24, 24)">
+    <rect width="52" height="52" rx="14" fill="url(#ico_swift)"/>
+    
+      <path d="M12 18a4 4 0 0 1 4-4h6.5l3 3.5H36a4 4 0 0 1 4 4V35a4 4 0 0 1-4 4H16a4 4 0 0 1-4-4V18Z" fill="rgba(255,255,255,0.92)"/>
+      <path d="M27 21l-5 7h4l-1.5 6 5.5-7.5h-4L27 21Z" fill="#0284C7"/>
+    
+  </g>
+
+  <!-- Title & Subtitle -->
+  <text x="90" y="47" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Segoe UI', sans-serif" font-size="20" font-weight="700" letter-spacing="-0.4">SwiftFinder</text>
+  <text x="90" y="68" fill="#8E96A8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Segoe UI', sans-serif" font-size="12.5" font-weight="500">초경량 네이티브 파일 탐색기</text>
+
+  <!-- Platform Badge (Top Right) -->
+  <g transform="translate(330, 26)">
+    <rect width="76" height="24" rx="12" fill="rgba(255,255,255,0.08)" stroke="#22D3EE" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="38" y="16" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Segoe UI', sans-serif" font-size="11" font-weight="600">Windows</text>
+  </g>
+
+  <!-- Hairline Divider -->
+  <line x1="24" y1="94" x2="406" y2="94" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+
+  <!-- Description Lines -->
+  <text x="24" y="124" fill="#E6EAF2" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Segoe UI', sans-serif" font-size="13.5" font-weight="500">Toss × Apple 감성의 단 362 KB 네이티브 Windows 탐색기</text>
+  <text x="24" y="148" fill="#9AA2B4" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Segoe UI', sans-serif" font-size="12.8" font-weight="400">초고속 번개 검색 · 저장 공간 통계 · 스마트 정리 · USB 폰</text>
+
+  <!-- Feature Pills -->
+  <g transform="translate(24, 178)">
+      <rect width="70" height="24" rx="12" fill="rgba(255,255,255,0.07)" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+      <text x="35" y="16" text-anchor="middle" fill="#D4D9E4" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Segoe UI', sans-serif" font-size="11" font-weight="500">~362 KB</text>
+    </g>
+  <g transform="translate(102, 178)">
+      <rect width="74" height="24" rx="12" fill="rgba(255,255,255,0.07)" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+      <text x="37" y="16" text-anchor="middle" fill="#D4D9E4" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Segoe UI', sans-serif" font-size="11" font-weight="500">번개 검색</text>
+    </g>
+  <g transform="translate(184, 178)">
+      <rect width="74" height="24" rx="12" fill="rgba(255,255,255,0.07)" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+      <text x="37" y="16" text-anchor="middle" fill="#D4D9E4" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Segoe UI', sans-serif" font-size="11" font-weight="500">용량 분석</text>
+    </g>
+  <g transform="translate(266, 178)">
+      <rect width="94" height="24" rx="12" fill="rgba(255,255,255,0.07)" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+      <text x="47" y="16" text-anchor="middle" fill="#D4D9E4" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Segoe UI', sans-serif" font-size="11" font-weight="500">USB 스마트폰</text>
+    </g>
+</svg>

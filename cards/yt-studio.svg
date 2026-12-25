@@ -1,0 +1,64 @@
+<svg width="430" height="222" viewBox="0 0 430 222" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cardBg_yt" x1="0" y1="0" x2="430" y2="222" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#141720"/>
+      <stop offset="100%" stop-color="#101219"/>
+    </linearGradient>
+    <radialGradient id="glow_yt" cx="14%" cy="14%" r="65%">
+      <stop offset="0%" stop-color="#FF453A" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#FF453A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ico_yt" x1="0" y1="0" x2="52" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF453A"/>
+      <stop offset="100%" stop-color="#D70015"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="430" height="222" rx="20" fill="url(#cardBg_yt)"/>
+  <rect width="430" height="222" rx="20" fill="url(#glow_yt)"/>
+  <rect x="0.75" y="0.75" width="428.5" height="220.5" rx="19.25" stroke="rgba(255,255,255,0.12)" stroke-width="1.5"/>
+
+  <!-- App Icon Squircle -->
+  <g transform="translate(24, 24)">
+    <rect width="52" height="52" rx="14" fill="url(#ico_yt)"/>
+    
+      <rect x="10" y="14" width="32" height="24" rx="7" fill="#fff"/>
+      <path d="M23 20.5l9.5 5.5-9.5 5.5v-11Z" fill="#FF3B30"/>
+    
+  </g>
+
+  <!-- Title & Subtitle -->
+  <text x="90" y="47" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Segoe UI', sans-serif" font-size="20" font-weight="700" letter-spacing="-0.4">YT-Studio</text>
+  <text x="90" y="68" fill="#8E96A8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Segoe UI', sans-serif" font-size="12.5" font-weight="500">유튜브 다운로드 &amp; 편집 스튜디오</text>
+
+  <!-- Platform Badge (Top Right) -->
+  <g transform="translate(292.8, 26)">
+    <rect width="113.19999999999999" height="24" rx="12" fill="rgba(255,255,255,0.08)" stroke="#FF453A" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="56.599999999999994" y="16" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Segoe UI', sans-serif" font-size="11" font-weight="600">PC + Android</text>
+  </g>
+
+  <!-- Hairline Divider -->
+  <line x1="24" y1="94" x2="406" y2="94" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+
+  <!-- Description Lines -->
+  <text x="24" y="124" fill="#E6EAF2" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Segoe UI', sans-serif" font-size="13.5" font-weight="500">유튜브 음원·영상 다운로드부터 구간 자르기까지 한 번에</text>
+  <text x="24" y="148" fill="#9AA2B4" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Segoe UI', sans-serif" font-size="12.8" font-weight="400">내장 영상·음원 편집 스튜디오를 PC와 Android에서 바로 사용</text>
+
+  <!-- Feature Pills -->
+  <g transform="translate(24, 178)">
+      <rect width="108" height="24" rx="12" fill="rgba(255,255,255,0.07)" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+      <text x="54" y="16" text-anchor="middle" fill="#D4D9E4" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Segoe UI', sans-serif" font-size="11" font-weight="500">음원·영상 저장</text>
+    </g>
+  <g transform="translate(140, 178)">
+      <rect width="85" height="24" rx="12" fill="rgba(255,255,255,0.07)" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+      <text x="42.5" y="16" text-anchor="middle" fill="#D4D9E4" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Segoe UI', sans-serif" font-size="11" font-weight="500">구간 자르기</text>
+    </g>
+  <g transform="translate(233, 178)">
+      <rect width="85" height="24" rx="12" fill="rgba(255,255,255,0.07)" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+      <text x="42.5" y="16" text-anchor="middle" fill="#D4D9E4" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Segoe UI', sans-serif" font-size="11" font-weight="500">내장 편집기</text>
+    </g>
+  <g transform="translate(326, 178)">
+      <rect width="90" height="24" rx="12" fill="rgba(255,255,255,0.07)" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+      <text x="45" y="16" text-anchor="middle" fill="#D4D9E4" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Segoe UI', sans-serif" font-size="11" font-weight="500">PC + 모바일</text>
+    </g>
+</svg>

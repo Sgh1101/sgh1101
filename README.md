@@ -1,12 +1,77 @@
-## Hi there 👋
+<div align="center">
+  <img src="./cards/header.svg" width="100%" alt="Sgh1101 Profile Header" />
+</div>
 
-### 🚀 바로 다운로드해서 쓰는 앱 (Desktop & Mobile)
-> 버튼을 누르면 저장소를 뒤지지 않고 설치 파일(.exe / .apk)이 즉시 다운로드됩니다.
+<br/>
 
-| 앱 | 소개 | 바로 다운로드 |
-|---|---|---|
-| **[AirZip](https://github.com/Sgh1101/airzip)** | Apple HIG 디자인 Windows 압축·해제 앱 (ALZip 호환 · 우클릭 미니 HUD · RAR/EGG/ALZ) | [![Windows](https://img.shields.io/badge/Windows-EXE-007AFF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Sgh1101/airzip/releases/latest/download/AirZip-Setup-1.0.0.exe) |
-| **[SwiftFinder](https://github.com/Sgh1101/swift-finder)** | 초경량 네이티브 Windows 파일 탐색기 (~362 KB · 번개 검색 · 스마트 정리) | [![Windows](https://img.shields.io/badge/Windows-EXE-007AFF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Sgh1101/swift-finder/releases/latest/download/SwiftFinder.exe) |
-| **[YT-Studio](https://github.com/Sgh1101/yt-studio)** | 유튜브 음원·영상 다운로드 & 구간 편집 스튜디오 (PC + Android) | [![Windows](https://img.shields.io/badge/Windows-EXE-007AFF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Sgh1101/yt-studio/releases/latest/download/YT-Studio-Setup.exe) [![Android](https://img.shields.io/badge/Android-APK-34C759?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Sgh1101/yt-studio/releases/latest/download/YT-Studio-Mobile.apk) |
-| **[탈출 (Jamkkan)](https://github.com/Sgh1101/jamkkan-public)** | Android & Wear OS 모의 수신전화 앱 | [![Android](https://img.shields.io/badge/Phone-APK-34C759?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Sgh1101/jamkkan-public/releases/download/v5.3.2/talchul-5.3.2-phone.apk) [![WearOS](https://img.shields.io/badge/Wear_OS-APK-5856D6?style=for-the-badge&logo=wearos&logoColor=white)](https://github.com/Sgh1101/jamkkan-public/releases/download/v5.3.2/talchul-5.3.2-wear.apk) |
-| **[SnapCam](https://github.com/Sgh1101/snapcam)** | Windows 화면 녹화 + 스크린샷 즉시 편집 올인원 유틸리티 | [![Repo](https://img.shields.io/badge/GitHub-Source-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sgh1101/snapcam) |
+### 🚀 앱 쇼케이스 · 원클릭 바로 다운로드
+> 각 카드를 클릭하면 저장소로 이동하고, 아래 다운로드 버튼을 누르면 **설치 파일(`.exe` / `.apk`)이 즉시 다운로드**됩니다.
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/Sgh1101/airzip">
+        <img src="./cards/airzip.svg" width="100%" alt="AirZip" />
+      </a>
+      <br/><br/>
+      <a href="https://github.com/Sgh1101/airzip/releases/latest/download/AirZip-Setup-1.0.0.exe">
+        <img src="https://img.shields.io/badge/Windows_%EB%B0%94%EB%A1%9C_%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-EXE-007AFF?style=for-the-badge&logo=windows&logoColor=white" alt="AirZip Windows Download"/>
+      </a>
+      <a href="https://github.com/Sgh1101/airzip">
+        <img src="https://img.shields.io/badge/GitHub-Source-24292F?style=for-the-badge&logo=github&logoColor=white" alt="AirZip Source"/>
+      </a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/Sgh1101/swift-finder">
+        <img src="./cards/swift-finder.svg" width="100%" alt="SwiftFinder" />
+      </a>
+      <br/><br/>
+      <a href="https://github.com/Sgh1101/swift-finder/releases/latest/download/SwiftFinder.exe">
+        <img src="https://img.shields.io/badge/Windows_%EB%B0%94%EB%A1%9C_%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-EXE-0EA5E9?style=for-the-badge&logo=windows&logoColor=white" alt="SwiftFinder Windows Download"/>
+      </a>
+      <a href="https://github.com/Sgh1101/swift-finder">
+        <img src="https://img.shields.io/badge/GitHub-Source-24292F?style=for-the-badge&logo=github&logoColor=white" alt="SwiftFinder Source"/>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/Sgh1101/yt-studio">
+        <img src="./cards/yt-studio.svg" width="100%" alt="YT-Studio" />
+      </a>
+      <br/><br/>
+      <a href="https://github.com/Sgh1101/yt-studio/releases/latest/download/YT-Studio-Setup.exe">
+        <img src="https://img.shields.io/badge/Windows-EXE-007AFF?style=for-the-badge&logo=windows&logoColor=white" alt="YT-Studio Windows"/>
+      </a>
+      <a href="https://github.com/Sgh1101/yt-studio/releases/latest/download/YT-Studio-Mobile.apk">
+        <img src="https://img.shields.io/badge/Android-APK-34C759?style=for-the-badge&logo=android&logoColor=white" alt="YT-Studio Android"/>
+      </a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/Sgh1101/jamkkan-public">
+        <img src="./cards/talchul.svg" width="100%" alt="탈출 (Jamkkan)" />
+      </a>
+      <br/><br/>
+      <a href="https://github.com/Sgh1101/jamkkan-public/releases/download/v5.3.2/talchul-5.3.2-phone.apk">
+        <img src="https://img.shields.io/badge/Phone-APK-34C759?style=for-the-badge&logo=android&logoColor=white" alt="Talchul Phone"/>
+      </a>
+      <a href="https://github.com/Sgh1101/jamkkan-public/releases/download/v5.3.2/talchul-5.3.2-wear.apk">
+        <img src="https://img.shields.io/badge/Wear_OS-APK-5856D6?style=for-the-badge&logo=wearos&logoColor=white" alt="Talchul Wear OS"/>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/Sgh1101/snapcam">
+        <img src="./cards/snapcam.svg" width="100%" alt="SnapCam" />
+      </a>
+      <br/><br/>
+      <a href="https://github.com/Sgh1101/snapcam">
+        <img src="https://img.shields.io/badge/GitHub-%EC%86%8C%EC%8A%A4_%EB%B3%B4%EA%B8%B0-24292F?style=for-the-badge&logo=github&logoColor=white" alt="SnapCam Repo"/>
+      </a>
+    </td>
+    <td width="50%" align="center" valign="middle">
+      <sub>더 많은 앱과 도구를 계속 만들고 있습니다 ✨</sub>
+    </td>
+  </tr>
+</table>

@@ -1,0 +1,35 @@
+<svg width="880" height="156" viewBox="0 0 880 156" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="880" y2="156" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F1117"/>
+      <stop offset="55%" stop-color="#141824"/>
+      <stop offset="100%" stop-color="#11131A"/>
+    </linearGradient>
+    <radialGradient id="g1" cx="15%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#0A84FF" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#0A84FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g2" cx="88%" cy="85%" r="50%">
+      <stop offset="0%" stop-color="#5E5CE6" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#5E5CE6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="880" height="156" rx="22" fill="url(#bg)"/>
+  <rect width="880" height="156" rx="22" fill="url(#g1)"/>
+  <rect width="880" height="156" rx="22" fill="url(#g2)"/>
+  <rect x="0.75" y="0.75" width="878.5" height="154.5" rx="21.25" stroke="rgba(255,255,255,0.12)" stroke-width="1.5"/>
+
+  <text x="42" y="64" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Segoe UI', sans-serif" font-size="32" font-weight="700" letter-spacing="-0.8">Sgh1101</text>
+  <text x="42" y="96" fill="#A1A8B8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Segoe UI', sans-serif" font-size="15.5" font-weight="500">빠르고 깔끔한 Desktop &amp; Mobile 유틸리티를 만듭니다.</text>
+
+  <g transform="translate(42, 112)">
+    <rect width="128" height="24" rx="12" fill="rgba(10,132,255,0.16)" stroke="rgba(10,132,255,0.38)" stroke-width="1"/>
+    <text x="64" y="16" text-anchor="middle" fill="#64B5FF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Segoe UI', sans-serif" font-size="11.5" font-weight="600">Windows Desktop</text>
+
+    <rect x="138" width="122" height="24" rx="12" fill="rgba(48,209,88,0.14)" stroke="rgba(48,209,88,0.36)" stroke-width="1"/>
+    <text x="199" y="16" text-anchor="middle" fill="#5CE17C" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Segoe UI', sans-serif" font-size="11.5" font-weight="600">Android &amp; Wear</text>
+
+    <rect x="270" width="150" height="24" rx="12" fill="rgba(255,255,255,0.07)" stroke="rgba(255,255,255,0.15)" stroke-width="1"/>
+    <text x="345" y="16" text-anchor="middle" fill="#D5DAE5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Segoe UI', sans-serif" font-size="11.5" font-weight="600">1-Click Direct Download</text>
+  </g>
+</svg>

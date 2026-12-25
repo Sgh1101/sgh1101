@@ -1,0 +1,66 @@
+<svg width="430" height="222" viewBox="0 0 430 222" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cardBg_snapcam" x1="0" y1="0" x2="430" y2="222" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#141720"/>
+      <stop offset="100%" stop-color="#101219"/>
+    </linearGradient>
+    <radialGradient id="glow_snapcam" cx="14%" cy="14%" r="65%">
+      <stop offset="0%" stop-color="#FF9F0A" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#FF9F0A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ico_snapcam" x1="0" y1="0" x2="52" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF9F0A"/>
+      <stop offset="100%" stop-color="#FF5E3A"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="430" height="222" rx="20" fill="url(#cardBg_snapcam)"/>
+  <rect width="430" height="222" rx="20" fill="url(#glow_snapcam)"/>
+  <rect x="0.75" y="0.75" width="428.5" height="220.5" rx="19.25" stroke="rgba(255,255,255,0.12)" stroke-width="1.5"/>
+
+  <!-- App Icon Squircle -->
+  <g transform="translate(24, 24)">
+    <rect width="52" height="52" rx="14" fill="url(#ico_snapcam)"/>
+    
+      <rect x="11" y="16" width="30" height="22" rx="5.5" fill="#fff"/>
+      <circle cx="26" cy="27" r="6" fill="#FF7A00"/>
+      <circle cx="26" cy="27" r="2.8" fill="#fff"/>
+      <rect x="20" y="12" width="12" height="5" rx="2" fill="rgba(255,255,255,0.85)"/>
+    
+  </g>
+
+  <!-- Title & Subtitle -->
+  <text x="90" y="47" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Segoe UI', sans-serif" font-size="20" font-weight="700" letter-spacing="-0.4">SnapCam</text>
+  <text x="90" y="68" fill="#8E96A8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Segoe UI', sans-serif" font-size="12.5" font-weight="500">화면 녹화 &amp; 즉시 캡처 편집</text>
+
+  <!-- Platform Badge (Top Right) -->
+  <g transform="translate(330, 26)">
+    <rect width="76" height="24" rx="12" fill="rgba(255,255,255,0.08)" stroke="#FF9F0A" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="38" y="16" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Segoe UI', sans-serif" font-size="11" font-weight="600">Windows</text>
+  </g>
+
+  <!-- Hairline Divider -->
+  <line x1="24" y1="94" x2="406" y2="94" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+
+  <!-- Description Lines -->
+  <text x="24" y="124" fill="#E6EAF2" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Segoe UI', sans-serif" font-size="13.5" font-weight="500">반디캠 스타일 고화질 화면 녹화 + Lightshot 스타일 캡처</text>
+  <text x="24" y="148" fill="#9AA2B4" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Segoe UI', sans-serif" font-size="12.8" font-weight="400">화면 캡처 직후 화살표·텍스트·모자이크까지 즉시 편집</text>
+
+  <!-- Feature Pills -->
+  <g transform="translate(24, 178)">
+      <rect width="74" height="24" rx="12" fill="rgba(255,255,255,0.07)" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+      <text x="37" y="16" text-anchor="middle" fill="#D4D9E4" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Segoe UI', sans-serif" font-size="11" font-weight="500">화면 녹화</text>
+    </g>
+  <g transform="translate(106, 178)">
+      <rect width="74" height="24" rx="12" fill="rgba(255,255,255,0.07)" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+      <text x="37" y="16" text-anchor="middle" fill="#D4D9E4" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Segoe UI', sans-serif" font-size="11" font-weight="500">즉시 편집</text>
+    </g>
+  <g transform="translate(188, 178)">
+      <rect width="67" height="24" rx="12" fill="rgba(255,255,255,0.07)" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+      <text x="33.5" y="16" text-anchor="middle" fill="#D4D9E4" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Segoe UI', sans-serif" font-size="11" font-weight="500">모자이크</text>
+    </g>
+  <g transform="translate(263, 178)">
+      <rect width="85" height="24" rx="12" fill="rgba(255,255,255,0.07)" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+      <text x="42.5" y="16" text-anchor="middle" fill="#D4D9E4" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Segoe UI', sans-serif" font-size="11" font-weight="500">올인원 캡처</text>
+    </g>
+</svg>

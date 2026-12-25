@@ -1,0 +1,63 @@
+<svg width="430" height="222" viewBox="0 0 430 222" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cardBg_talchul" x1="0" y1="0" x2="430" y2="222" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#141720"/>
+      <stop offset="100%" stop-color="#101219"/>
+    </linearGradient>
+    <radialGradient id="glow_talchul" cx="14%" cy="14%" r="65%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ico_talchul" x1="0" y1="0" x2="52" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#4F46E5"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="430" height="222" rx="20" fill="url(#cardBg_talchul)"/>
+  <rect width="430" height="222" rx="20" fill="url(#glow_talchul)"/>
+  <rect x="0.75" y="0.75" width="428.5" height="220.5" rx="19.25" stroke="rgba(255,255,255,0.12)" stroke-width="1.5"/>
+
+  <!-- App Icon Squircle -->
+  <g transform="translate(24, 24)">
+    <rect width="52" height="52" rx="14" fill="url(#ico_talchul)"/>
+    
+      <path d="M18.5 14.5c1.2-1.2 3.2-1 4.2.4l2 2.8c.8 1.1.6 2.6-.4 3.5l-1.6 1.4a13 13 0 0 0 6.7 6.7l1.4-1.6c.9-1 2.4-1.2 3.5-.4l2.8 2c1.4 1 1.6 3 .4 4.2l-1.5 1.5c-1.8 1.8-4.6 2.2-7 1-5.6-2.8-10.2-7.4-13-13-1.2-2.4-.8-5.2 1-7l1.5-1.5Z" fill="#fff"/>
+    
+  </g>
+
+  <!-- Title & Subtitle -->
+  <text x="90" y="47" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Segoe UI', sans-serif" font-size="20" font-weight="700" letter-spacing="-0.4">탈출 (Jamkkan)</text>
+  <text x="90" y="68" fill="#8E96A8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Segoe UI', sans-serif" font-size="12.5" font-weight="500">Android &amp; Wear OS 모의 전화</text>
+
+  <!-- Platform Badge (Top Right) -->
+  <g transform="translate(292.8, 26)">
+    <rect width="113.19999999999999" height="24" rx="12" fill="rgba(255,255,255,0.08)" stroke="#8B5CF6" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="56.599999999999994" y="16" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Segoe UI', sans-serif" font-size="11" font-weight="600">Phone + Wear</text>
+  </g>
+
+  <!-- Hairline Divider -->
+  <line x1="24" y1="94" x2="406" y2="94" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+
+  <!-- Description Lines -->
+  <text x="24" y="124" fill="#E6EAF2" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Segoe UI', sans-serif" font-size="13.5" font-weight="500">어색한 자리에서 자연스럽게 빠져나오는 모의 수신전화 앱</text>
+  <text x="24" y="148" fill="#9AA2B4" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Segoe UI', sans-serif" font-size="12.8" font-weight="400">스마트폰과 갤럭시 워치(Wear OS) 연동으로 즉시 전화 호출</text>
+
+  <!-- Feature Pills -->
+  <g transform="translate(24, 178)">
+      <rect width="97" height="24" rx="12" fill="rgba(255,255,255,0.07)" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+      <text x="48.5" y="16" text-anchor="middle" fill="#D4D9E4" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Segoe UI', sans-serif" font-size="11" font-weight="500">모의 수신전화</text>
+    </g>
+  <g transform="translate(129, 178)">
+      <rect width="70" height="24" rx="12" fill="rgba(255,255,255,0.07)" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+      <text x="35" y="16" text-anchor="middle" fill="#D4D9E4" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Segoe UI', sans-serif" font-size="11" font-weight="500">Android</text>
+    </g>
+  <g transform="translate(207, 178)">
+      <rect width="70" height="24" rx="12" fill="rgba(255,255,255,0.07)" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+      <text x="35" y="16" text-anchor="middle" fill="#D4D9E4" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Segoe UI', sans-serif" font-size="11" font-weight="500">Wear OS</text>
+    </g>
+  <g transform="translate(285, 178)">
+      <rect width="74" height="24" rx="12" fill="rgba(255,255,255,0.07)" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+      <text x="37" y="16" text-anchor="middle" fill="#D4D9E4" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Segoe UI', sans-serif" font-size="11" font-weight="500">원탭 호출</text>
+    </g>
+</svg>
