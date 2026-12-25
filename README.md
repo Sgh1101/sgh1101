@@ -1,77 +1,68 @@
-<div align="center">
-  <img src="./cards/header.svg" width="100%" alt="Sgh1101 Profile Header" />
-</div>
+# Hi, I'm Sgh1101 👋
+
+빠르고 가볍고 직관적인 데스크톱 · 모바일 앱을 만듭니다.  
+카드를 클릭하거나 아래 **바로 다운로드** 버튼을 누르면 GitHub를 거치지 않고 설치 파일(`.exe` / `.apk`)이 즉시 다운로드됩니다.
+
+---
+
+## 💻 Desktop App
+
+<a href="https://github.com/Sgh1101/swift-finder/releases/latest/download/SwiftFinder.exe">
+  <img src="./cards/swiftfinder-card.svg" alt="SwiftFinder Showcase Card" width="100%" />
+</a>
+
+<p align="left">
+  <a href="https://github.com/Sgh1101/swift-finder/releases/latest/download/SwiftFinder.exe">
+    <img src="https://img.shields.io/badge/Windows%20%EB%B0%94%EB%A1%9C%20%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-SwiftFinder.exe%20(362KB)-3182F6?style=for-the-badge&logo=windows&logoColor=white" alt="Download SwiftFinder.exe" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/Sgh1101/swift-finder">
+    <img src="https://img.shields.io/badge/%EC%86%8C%EC%8A%A4%20%EB%B3%B4%EA%B8%B0-GitHub-191F28?style=for-the-badge&logo=github&logoColor=white" alt="SwiftFinder Repo" />
+  </a>
+</p>
+
+---
+
+## 📱 Mobile & Watch Apps
+
+<a href="https://github.com/Sgh1101/jamkkan-public">
+  <img src="./cards/talchul-card.svg" alt="탈출콜 Showcase Card" width="100%" />
+</a>
+
+<p align="left">
+  <a href="https://github.com/Sgh1101/jamkkan-public/releases/download/v5.3.2/talchul-5.3.2-phone.apk">
+    <img src="https://img.shields.io/badge/Android%20%ED%8F%B0%20APK-%EB%B0%94%EB%A1%9C%20%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-00C471?style=for-the-badge&logo=android&logoColor=white" alt="Download Phone APK" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/Sgh1101/jamkkan-public/releases/download/v5.3.2/talchul-5.3.2-wear.apk">
+    <img src="https://img.shields.io/badge/Wear%20OS%20%EC%9B%8C%EC%B9%98%20APK-%EB%B0%94%EB%A1%9C%20%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-8B5CF6?style=for-the-badge&logo=wearos&logoColor=white" alt="Download Wear APK" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/Sgh1101/jamkkan-public">
+    <img src="https://img.shields.io/badge/%EC%86%8C%EC%8A%A4%20%EB%B3%B4%EA%B8%B0-GitHub-191F28?style=for-the-badge&logo=github&logoColor=white" alt="Jamkkan Repo" />
+  </a>
+</p>
 
 <br/>
 
-### 🚀 앱 쇼케이스 · 원클릭 바로 다운로드
-> 각 카드를 클릭하면 저장소로 이동하고, 아래 다운로드 버튼을 누르면 **설치 파일(`.exe` / `.apk`)이 즉시 다운로드**됩니다.
+<a href="https://github.com/Sgh1101/xx/releases/download/latest-debug/app-debug.apk">
+  <img src="./cards/xdownloader-card.svg" alt="X 다운로더 Showcase Card" width="100%" />
+</a>
 
-<table>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/Sgh1101/airzip">
-        <img src="./cards/airzip.svg" width="100%" alt="AirZip" />
-      </a>
-      <br/><br/>
-      <a href="https://github.com/Sgh1101/airzip/releases/latest/download/AirZip-Setup-1.0.0.exe">
-        <img src="https://img.shields.io/badge/Windows_%EB%B0%94%EB%A1%9C_%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-EXE-007AFF?style=for-the-badge&logo=windows&logoColor=white" alt="AirZip Windows Download"/>
-      </a>
-      <a href="https://github.com/Sgh1101/airzip">
-        <img src="https://img.shields.io/badge/GitHub-Source-24292F?style=for-the-badge&logo=github&logoColor=white" alt="AirZip Source"/>
-      </a>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/Sgh1101/swift-finder">
-        <img src="./cards/swift-finder.svg" width="100%" alt="SwiftFinder" />
-      </a>
-      <br/><br/>
-      <a href="https://github.com/Sgh1101/swift-finder/releases/latest/download/SwiftFinder.exe">
-        <img src="https://img.shields.io/badge/Windows_%EB%B0%94%EB%A1%9C_%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-EXE-0EA5E9?style=for-the-badge&logo=windows&logoColor=white" alt="SwiftFinder Windows Download"/>
-      </a>
-      <a href="https://github.com/Sgh1101/swift-finder">
-        <img src="https://img.shields.io/badge/GitHub-Source-24292F?style=for-the-badge&logo=github&logoColor=white" alt="SwiftFinder Source"/>
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/Sgh1101/yt-studio">
-        <img src="./cards/yt-studio.svg" width="100%" alt="YT-Studio" />
-      </a>
-      <br/><br/>
-      <a href="https://github.com/Sgh1101/yt-studio/releases/latest/download/YT-Studio-Setup.exe">
-        <img src="https://img.shields.io/badge/Windows-EXE-007AFF?style=for-the-badge&logo=windows&logoColor=white" alt="YT-Studio Windows"/>
-      </a>
-      <a href="https://github.com/Sgh1101/yt-studio/releases/latest/download/YT-Studio-Mobile.apk">
-        <img src="https://img.shields.io/badge/Android-APK-34C759?style=for-the-badge&logo=android&logoColor=white" alt="YT-Studio Android"/>
-      </a>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/Sgh1101/jamkkan-public">
-        <img src="./cards/talchul.svg" width="100%" alt="탈출 (Jamkkan)" />
-      </a>
-      <br/><br/>
-      <a href="https://github.com/Sgh1101/jamkkan-public/releases/download/v5.3.2/talchul-5.3.2-phone.apk">
-        <img src="https://img.shields.io/badge/Phone-APK-34C759?style=for-the-badge&logo=android&logoColor=white" alt="Talchul Phone"/>
-      </a>
-      <a href="https://github.com/Sgh1101/jamkkan-public/releases/download/v5.3.2/talchul-5.3.2-wear.apk">
-        <img src="https://img.shields.io/badge/Wear_OS-APK-5856D6?style=for-the-badge&logo=wearos&logoColor=white" alt="Talchul Wear OS"/>
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/Sgh1101/snapcam">
-        <img src="./cards/snapcam.svg" width="100%" alt="SnapCam" />
-      </a>
-      <br/><br/>
-      <a href="https://github.com/Sgh1101/snapcam">
-        <img src="https://img.shields.io/badge/GitHub-%EC%86%8C%EC%8A%A4_%EB%B3%B4%EA%B8%B0-24292F?style=for-the-badge&logo=github&logoColor=white" alt="SnapCam Repo"/>
-      </a>
-    </td>
-    <td width="50%" align="center" valign="middle">
-      <sub>더 많은 앱과 도구를 계속 만들고 있습니다 ✨</sub>
-    </td>
-  </tr>
-</table>
+<p align="left">
+  <a href="https://github.com/Sgh1101/xx/releases/download/latest-debug/app-debug.apk">
+    <img src="https://img.shields.io/badge/Android%20APK-%EB%B0%94%EB%A1%9C%20%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-00C471?style=for-the-badge&logo=android&logoColor=white" alt="Download X Downloader APK" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/Sgh1101/xx">
+    <img src="https://img.shields.io/badge/%EC%86%8C%EC%8A%A4%20%EB%B3%B4%EA%B8%B0-GitHub-191F28?style=for-the-badge&logo=github&logoColor=white" alt="X Downloader Repo" />
+  </a>
+</p>
+
+---
+
+## 🌐 Other Public Projects
+
+| Project | Description |
+| :--- | :--- |
+| [**atrium**](https://github.com/Sgh1101/atrium) | Atrium (아트리움) |

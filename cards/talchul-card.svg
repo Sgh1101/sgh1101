@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 224" width="860" height="224">
+  <defs>
+    <linearGradient id="tBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#13191D"/>
+      <stop offset="100%" stop-color="#161B26"/>
+    </linearGradient>
+    <radialGradient id="greenGlow" cx="12%" cy="35%" r="50%">
+      <stop offset="0%" stop-color="#00C471" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#00C471" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tIconBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22D98A"/>
+      <stop offset="100%" stop-color="#00A862"/>
+    </linearGradient>
+    <style>
+      .font { font-family: -apple-system, BlinkMacSystemFont, 'Pretendard', 'Noto Sans KR', 'Malgun Gothic', 'Segoe UI', sans-serif; }
+    </style>
+  </defs>
+
+  <rect x="2" y="2" width="856" height="220" rx="22" fill="url(#tBg)" stroke="#243339" stroke-width="1.5"/>
+  <rect x="2" y="2" width="856" height="220" rx="22" fill="url(#greenGlow)"/>
+
+  <!-- Left Icon -->
+  <g transform="translate(34, 42)">
+    <rect x="0" y="0" width="96" height="96" rx="24" fill="url(#tIconBg)"/>
+    <!-- Minimalist Phone Call Glyph -->
+    <path d="M34,30 C32,30 28,34 28,39 C28,55 41,68 57,68 C62,68 66,64 66,62 L61,54 C60,52 57,52 55,53 L51,55 C46,53 43,50 41,45 L43,41 C44,39 44,36 42,35 Z" fill="#FFFFFF"/>
+    <path d="M54,31 C60,33 63,36 65,42" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.85"/>
+  </g>
+  <g transform="translate(34, 152)">
+    <rect x="0" y="0" width="96" height="26" rx="8" fill="#1A2A27" stroke="#25423B" stroke-width="1"/>
+    <text x="18" y="17" class="font" font-size="11.5" font-weight="700" fill="#4AE3A0">v5.3.2 Beta</text>
+  </g>
+
+  <g transform="translate(158, 34)">
+    <rect x="0" y="0" width="218" height="24" rx="12" fill="#16302A" stroke="#225245" stroke-width="1"/>
+    <text x="12" y="16" class="font" font-size="11" font-weight="700" fill="#3BE29B">MOBILE &amp; WATCH · ANDROID / WEAR OS</text>
+
+    <text x="0" y="56" class="font" font-size="26" font-weight="800" fill="#FFFFFF">탈출콜 (Jamkkan)</text>
+    <text x="230" y="55" class="font" font-size="15" font-weight="600" fill="#8EA0BC">Android &amp; Wear OS 모의 수신전화 앱</text>
+
+    <text x="0" y="82" class="font" font-size="13.5" fill="#A6B4C8">어색하거나 불편한 자리에서 자연스럽게 빠져나올 수 있는 스마트폰 · 갤럭시 워치 연동 모의 전화</text>
+
+    <g transform="translate(0, 104)">
+      <rect x="0" y="0" width="156" height="32" rx="10" fill="#1C242D" stroke="#293543" stroke-width="1"/>
+      <text x="14" y="20.5" class="font" font-size="12.5" font-weight="600" fill="#E5EDF8">📱 Android 폰 APK</text>
+
+      <rect x="166" y="0" width="166" height="32" rx="10" fill="#1C242D" stroke="#293543" stroke-width="1"/>
+      <text x="180" y="20.5" class="font" font-size="12.5" font-weight="600" fill="#E5EDF8">⌚ Wear OS 워치 연동</text>
+
+      <rect x="342" y="0" width="174" height="32" rx="10" fill="#1C242D" stroke="#293543" stroke-width="1"/>
+      <text x="356" y="20.5" class="font" font-size="12.5" font-weight="600" fill="#E5EDF8">🔔 자연스러운 수신 UI</text>
+    </g>
+
+    <text x="0" y="162" class="font" font-size="12" fill="#6F809B">아래 버튼에서 폰용 / 워치용 APK를 바로 다운로드해 설치할 수 있습니다.</text>
+  </g>
+</svg>

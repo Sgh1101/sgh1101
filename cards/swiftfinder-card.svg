@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 268" width="860" height="268">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#131722"/>
+      <stop offset="55%" stop-color="#171C2A"/>
+      <stop offset="100%" stop-color="#121826"/>
+    </linearGradient>
+    <radialGradient id="blueGlow" cx="14%" cy="30%" r="52%">
+      <stop offset="0%" stop-color="#3182F6" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#3182F6" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#3182F6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="iconBg" x1="15%" y1="6%" x2="88%" y2="94%">
+      <stop offset="0%" stop-color="#62C8FF"/>
+      <stop offset="48%" stop-color="#3182F6"/>
+      <stop offset="100%" stop-color="#1657D6"/>
+    </linearGradient>
+    <linearGradient id="ctaGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B8CFF"/>
+      <stop offset="100%" stop-color="#226CE8"/>
+    </linearGradient>
+    <style>
+      .font { font-family: -apple-system, BlinkMacSystemFont, 'Pretendard', 'Noto Sans KR', 'Malgun Gothic', 'Segoe UI', sans-serif; }
+    </style>
+  </defs>
+
+  <!-- Card Shell -->
+  <rect x="2" y="2" width="856" height="264" rx="22" fill="url(#cardBg)" stroke="#263044" stroke-width="1.5"/>
+  <rect x="2" y="2" width="856" height="264" rx="22" fill="url(#blueGlow)"/>
+
+  <!-- Top subtle highlight hairline -->
+  <line x1="28" y1="3" x2="832" y2="3" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
+
+  <!-- Left: SwiftFinder Squircle Logo -->
+  <g transform="translate(34, 44)">
+    <rect x="0" y="0" width="112" height="112" rx="28" fill="url(#iconBg)"/>
+    <rect x="1" y="1" width="110" height="110" rx="27" fill="none" stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="1.5"/>
+    <!-- Frosted back folder tab -->
+    <path d="M22,38 C22,32 26,28 32,28 L49,28 C53,28 56,30 58,33 L62,38 L82,38 C87,38 90,42 90,47 L90,58 L22,58 Z" fill="#FFFFFF" fill-opacity="0.52"/>
+    <!-- Front white folder -->
+    <path d="M22,50 C22,45 25,41 30,41 L82,41 C87,41 90,45 90,50 L90,78 C90,84 85,89 79,89 L33,89 C27,89 22,84 22,78 Z" fill="#FFFFFF"/>
+    <!-- Swift double chevron -->
+    <path d="M43,57 L53,65 L43,73" fill="none" stroke="#3182F6" stroke-opacity="0.34" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M53,53.5 L67.5,65 L53,76.5" fill="none" stroke="#2573EE" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Version / Size Pill under logo -->
+  <g transform="translate(34, 172)">
+    <rect x="0" y="0" width="112" height="28" rx="9" fill="#1E2738" stroke="#2D3B55" stroke-width="1"/>
+    <circle cx="16" cy="14" r="4" fill="#00C471"/>
+    <text x="27" y="18.5" class="font" font-size="11.5" font-weight="700" fill="#D5E2F5">v1.0 · 362 KB</text>
+  </g>
+
+  <!-- Center/Right Content -->
+  <g transform="translate(174, 34)">
+    <!-- Eyebrow Pill -->
+    <rect x="0" y="0" width="232" height="24" rx="12" fill="#1C2C49" stroke="#2B4675" stroke-width="1"/>
+    <text x="12" y="16" class="font" font-size="11" font-weight="700" fill="#68A8FF">DESKTOP APP · WINDOWS 10 / 11 (x64)</text>
+
+    <!-- Title & Subtitle -->
+    <text x="0" y="56" class="font" font-size="28" font-weight="800" fill="#FFFFFF">SwiftFinder</text>
+    <text x="166" y="55" class="font" font-size="15" font-weight="600" fill="#8EA0BC">초경량 네이티브 Windows 파일 탐색기</text>
+
+    <text x="0" y="82" class="font" font-size="13.5" fill="#A6B4C8">Toss Design System × Apple HIG 디자인 · 설치 및 외부 런타임 없는 단일 네이티브 실행 파일</text>
+
+    <!-- 2x3 Feature Chips -->
+    <g transform="translate(0, 102)">
+      <rect x="0" y="0" width="186" height="32" rx="10" fill="#1D2433" stroke="#2A3449" stroke-width="1"/>
+      <text x="14" y="20.5" class="font" font-size="12.5" font-weight="600" fill="#E5EDF8">⚡ 번개 검색 · 초성 지원</text>
+
+      <rect x="196" y="0" width="194" height="32" rx="10" fill="#1D2433" stroke="#2A3449" stroke-width="1"/>
+      <text x="210" y="20.5" class="font" font-size="12.5" font-weight="600" fill="#E5EDF8">📊 저장 공간 · 통계 차트</text>
+
+      <rect x="400" y="0" width="196" height="32" rx="10" fill="#1D2433" stroke="#2A3449" stroke-width="1"/>
+      <text x="414" y="20.5" class="font" font-size="12.5" font-weight="600" fill="#E5EDF8">✨ 스마트 정리 · 중복 제거</text>
+
+      <rect x="0" y="42" width="186" height="32" rx="10" fill="#1D2433" stroke="#2A3449" stroke-width="1"/>
+      <text x="14" y="62.5" class="font" font-size="12.5" font-weight="600" fill="#E5EDF8">📱 USB 스마트폰 (MTP)</text>
+
+      <rect x="196" y="42" width="194" height="32" rx="10" fill="#1D2433" stroke="#2A3449" stroke-width="1"/>
+      <text x="210" y="62.5" class="font" font-size="12.5" font-weight="600" fill="#E5EDF8">◫ 듀얼 페인 · 멀티 탭</text>
+
+      <rect x="400" y="42" width="196" height="32" rx="10" fill="#1D2433" stroke="#2A3449" stroke-width="1"/>
+      <text x="414" y="62.5" class="font" font-size="12.5" font-weight="600" fill="#E5EDF8">⌘ 커맨드 팔레트 · ZIP</text>
+    </g>
+
+    <!-- Bottom CTA bar inside card -->
+    <g transform="translate(0, 192)">
+      <text x="0" y="16" class="font" font-size="12" fill="#6F809B">Win32 FindFirstFileExW 고속 스캔 · System32 4,700개 항목 16ms · 라이트/다크 모드</text>
+      <rect x="506" y="-4" width="144" height="32" rx="10" fill="url(#ctaGrad)"/>
+      <text x="524" y="16.5" class="font" font-size="12.5" font-weight="700" fill="#FFFFFF">바로 다운로드 ↓</text>
+    </g>
+  </g>
+</svg>

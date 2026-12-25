@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 196" width="860" height="196">
+  <defs>
+    <linearGradient id="xBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#14161D"/>
+      <stop offset="100%" stop-color="#1B1929"/>
+    </linearGradient>
+    <radialGradient id="purpleGlow" cx="12%" cy="35%" r="50%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="xIconBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A78BFA"/>
+      <stop offset="100%" stop-color="#6D28D9"/>
+    </linearGradient>
+    <style>
+      .font { font-family: -apple-system, BlinkMacSystemFont, 'Pretendard', 'Noto Sans KR', 'Malgun Gothic', 'Segoe UI', sans-serif; }
+    </style>
+  </defs>
+
+  <rect x="2" y="2" width="856" height="192" rx="22" fill="url(#xBg)" stroke="#2A2740" stroke-width="1.5"/>
+  <rect x="2" y="2" width="856" height="192" rx="22" fill="url(#purpleGlow)"/>
+
+  <g transform="translate(34, 42)">
+    <rect x="0" y="0" width="96" height="96" rx="24" fill="url(#xIconBg)"/>
+    <!-- Download arrow glyph -->
+    <path d="M48,26 L48,58 M34,46 L48,60 L62,46 M30,70 L66,70" fill="none" stroke="#FFFFFF" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <g transform="translate(158, 34)">
+    <rect x="0" y="0" width="154" height="24" rx="12" fill="#261F3D" stroke="#3F3268" stroke-width="1"/>
+    <text x="12" y="16" class="font" font-size="11" font-weight="700" fill="#B79DFF">MOBILE APP · ANDROID</text>
+
+    <text x="0" y="56" class="font" font-size="25" font-weight="800" fill="#FFFFFF">X 다운로더</text>
+    <text x="134" y="55" class="font" font-size="15" font-weight="600" fill="#8EA0BC">Android 모바일 미디어 다운로더</text>
+
+    <text x="0" y="82" class="font" font-size="13.5" fill="#A6B4C8">링크 공유만으로 모바일에서 간편하게 미디어를 저장할 수 있는 초경량 Android 앱</text>
+
+    <g transform="translate(0, 102)">
+      <rect x="0" y="0" width="144" height="30" rx="9" fill="#1F1E2E" stroke="#332F4D" stroke-width="1"/>
+      <text x="14" y="19.5" class="font" font-size="12" font-weight="600" fill="#E5EDF8">📱 Android APK</text>
+
+      <rect x="154" y="0" width="158" height="30" rx="9" fill="#1F1E2E" stroke="#332F4D" stroke-width="1"/>
+      <text x="168" y="19.5" class="font" font-size="12" font-weight="600" fill="#E5EDF8">⚡ 원터치 빠른 저장</text>
+    </g>
+  </g>
+</svg>
