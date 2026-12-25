@@ -32,6 +32,7 @@ ICONS = {
     "insta-save": '<rect class="b" x="3" y="3" width="18" height="18" rx="5"/><path class="l" d="M12 7v8M8.500 11.800L12 15.300l3.500-3.500"/>',
     "x-downloader": '<circle class="b" cx="12" cy="10" r="8"/><path d="M10 6.500l5.500 3.500-5.500 3.500z"/><path class="l" d="M6 21.500h12"/>',
     "snapcam": '<rect class="b" x="2.5" y="5.5" width="13.5" height="13" rx="3"/><path class="b" d="M16 10l5.5-3v10L16 14z"/><circle cx="9.25" cy="12" r="2.6"/>',
+    "yt-studio": '<rect class="b" x="2.5" y="4" width="19" height="14" rx="4"/><path d="M10 8.2L15.5 11L10 13.8z"/><path class="l" d="M7 21h10"/>',
     "agentnest": '<path class="l b2" d="M12 6L5.500 17h13z"/><circle cx="12" cy="6" r="3.400"/><circle cx="5.500" cy="17" r="3.400"/><circle cx="18.500" cy="17" r="3.400"/>',
 }
 
