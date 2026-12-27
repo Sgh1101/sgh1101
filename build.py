@@ -35,6 +35,7 @@ ICONS = {
     "yt-studio": '<rect class="b" x="2.5" y="4" width="19" height="14" rx="4"/><path d="M10 8.2L15.5 11L10 13.8z"/><path class="l" d="M7 21h10"/>',
     "swift-finder": '<path class="b" d="M2.500 7a2.500 2.500 0 0 1 2.500-2.500h4l2 2.500h8A2.500 2.500 0 0 1 21.500 9.500V17a2.500 2.500 0 0 1-2.500 2.500H5A2.500 2.500 0 0 1 2.500 17z"/><path d="M13 9l-4.500 5h3l-1 4 4.500-5h-3z"/>',
     "airzip": '<rect class="b" x="4" y="2.500" width="16" height="19" rx="3.500"/><path class="l" d="M12 3v2M12 7v2M12 11v2"/><rect x="10" y="14" width="4" height="5" rx="1.300"/>',
+    "valopulse": '<path class="b" d="M12 2l9 5v10l-9 5-9-5V7z"/><path class="l" d="M4.500 12h4l2-4.500 3 9 2-4.500h4"/>',
     "agentnest": '<path class="l b2" d="M12 6L5.500 17h13z"/><circle cx="12" cy="6" r="3.400"/><circle cx="5.500" cy="17" r="3.400"/><circle cx="18.500" cy="17" r="3.400"/>',
 }
 
