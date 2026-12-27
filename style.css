@@ -158,3 +158,9 @@ footer span{margin-right:auto;font-weight:700;color:var(--ink)}footer a{color:va
 .pts b{display:block;color:var(--ink);font-size:18px;margin-bottom:4px}
 @media(max-width:860px){.me{grid-template-columns:1fr;gap:28px}}
 @media(max-width:640px){.bar a[href="/#skills"]{display:none}}
+
+/* 조회수 */
+.views{font:500 13px/1 var(--mono);color:var(--mute);margin-top:18px}
+.views b{color:var(--ink);font-weight:700}
+.views[hidden]{display:none}
+.hero .views:not([hidden]){display:inline-block;margin:0 0 0 14px}

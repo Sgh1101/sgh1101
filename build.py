@@ -109,6 +109,13 @@ def about():
     return f'''<section class="band alt" id="about"><div class="wrap">{label("01", "소개")}<div class="me"><div><h2>{e(a["title"])}</h2>{paras(a["text"])}</div><ul class="pts">{pts}</ul></div></div></section>'''
 
 
+def views(page):
+    """조회수 표시. 숫자를 받기 전이나 저장소가 없으면 숨겨 둔다. 같은 탭에서는 페이지마다 한 번만 센다."""
+    return f'''<p class="views" id="views" hidden>조회 <b></b>회</p><script>{{const el=document.getElementById('views'),k='seen:{page}';let v=true;try{{v=!sessionStorage.getItem(k)}}catch{{}}
+fetch('/api/views',{{method:'POST',headers:{{'Content-Type':'application/json'}},body:JSON.stringify({{page:'{page}',visit:v}})}}).then(r=>r.ok?r.json():0).then(d=>{{if(!d)return;
+try{{sessionStorage.setItem(k,1)}}catch{{}}el.querySelector('b').textContent=d.views.toLocaleString('ko-KR');el.hidden=false}}).catch(()=>{{}})}}</script>'''
+
+
 def index():
     feat = [p for p in PS if p.get("featured")]
     rest = [p for p in PS if not p.get("featured")]
@@ -118,7 +125,7 @@ def index():
     btn = lambda c, t, on: f'<button type="button" aria-pressed="{"true" if on else "false"}" data-c="{e(c)}">{e(t)}</button>'
     hero_email = f'<a class="btn" href="mailto:{e(EMAIL_ADDR)}">{e(EMAIL_LINK["label"])}</a>' if EMAIL_ADDR else ""
     return head(f'{P["name"]} · 만든 것들', P["intro"], "/", "/img/og.png") + f"""
-<header class="hero"><div class="wrap"><div class="htx"><p class="now"><i></i>지금 만드는 중 · {e(feat[0]["name"])}</p><h1>{e(P["headline"])}</h1><p class="intro">{e(P["intro"])}</p>
+<header class="hero"><div class="wrap"><div class="htx"><p class="now"><i></i>지금 만드는 중 · {e(feat[0]["name"])}</p>{views("home")}<h1>{e(P["headline"])}</h1><p class="intro">{e(P["intro"])}</p>
 <div class="links"><a class="btn pri" href="#work">메인 작업 보기</a><a class="btn" href="{GH}" rel="noopener">GitHub</a>{hero_email}</div></div>
 <div class="desk" aria-hidden="true">{"".join(f'<span class="sh s{i}">{shot(p, False)}</span>' for i, p in enumerate(f for f in feat if f.get("img")))}</div></div></header>
 <main>{about()}<section class="band" id="work"><div class="wrap">{label("02", "메인 작업")}<h2>지금 가장 공들이는 세 가지</h2><div class="cards">{"".join(card(p, "wide" if i == 0 else "half") for i, p in enumerate(feat))}</div></div></section>
@@ -165,7 +172,7 @@ def detail(i, p):
     notes = f'<h3 class="mini">알아 두세요</h3><ul class="dots">{li(p["notes"])}</ul>' if p.get("notes") else ""
     og_img = f'/img/{p["slug"]}.webp' if p.get("img") else "/img/og.png"
     return head(f'{p["name"]} · {P["name"]}', p["tagline"], f'/p/{p["slug"]}', og_img) + f"""
-<main><header class="phero" style="--a:{a};--b:{b}"><div class="wrap"><a class="back" href="/#work">모든 작품</a><div class="pt">{icon(p)}<div><h1>{e(p["name"])}</h1><p class="en">{e(p["en"])}</p></div></div><p class="lead">{e(p["tagline"])}</p>{links}</div>{pic}</header>
+<main><header class="phero" style="--a:{a};--b:{b}"><div class="wrap"><a class="back" href="/#work">모든 작품</a><div class="pt">{icon(p)}<div><h1>{e(p["name"])}</h1><p class="en">{e(p["en"])}</p></div></div><p class="lead">{e(p["tagline"])}</p>{views(p["slug"])}{links}</div>{pic}</header>
 <section class="band"><div class="wrap read">{num("소개")}{paras(p["about"])}{when}
 <dl class="facts"><div><dt>상태</dt><dd>{e(p["status"])}</dd></div><div><dt>마지막 작업</dt><dd>{p["date"].replace("-", ".")}</dd></div><div><dt>분류</dt><dd>{e(p["cat"])}</dd></div></dl></div></section>
 <section class="band alt"><div class="wrap">{num("기능")}<h2>주요 기능</h2><ul class="feats">{li(p["features"])}</ul></div></section>
@@ -188,4 +195,5 @@ shutil.rmtree(pd, ignore_errors=True)
 os.makedirs(pd, exist_ok=True)
 for i, p in enumerate(PS):
     write(os.path.join(pd, p["slug"] + ".html"), detail(i, p))
+write(os.path.join(ROOT, "api", "_pages.json"), json.dumps(["home"] + [p["slug"] for p in PS]) + "\n")
 print("built", len(PS), "projects")
