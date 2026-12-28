@@ -162,7 +162,7 @@ def detail(i, p):
     links = "".join(f'<a class="btn{" pri" if k == 0 else ""}" href="{e(u)}"{" download" if is_dl else ""} rel="noopener">{t}</a>'
                     for k, (t, u, is_dl) in enumerate((t, u, is_dl) for t, u, is_dl in [
                         *((f"↓ {t} 바로 받기", safe(u), True) for t, u in p.get("downloads", [])),
-                        ("릴리스 보기" if p.get("downloads") else "사이트 열기", safe(p["site"]), False),
+                        ("릴리스 보기" if "github.com" in p["site"] and p.get("downloads") else "사이트 열기", safe(p["site"]), False),
                         ("GitHub 보기", safe(p["repo"]), False),
                     ] if u))
     links = f'<div class="links">{links}</div>' if links else ""
