@@ -663,7 +663,7 @@
         "yt-dlp",
         "Chrome 확장"
       ],
-      "site": "https://github.com/Sgh1101/xx/releases/tag/latest-debug",
+      "site": "https://github.com/Sgh1101/xx/releases/tag/v1.7",
       "repo": "https://github.com/Sgh1101/xx",
       "img": "X 영상 다운로더 홍보 그림: 링크를 붙여 넣으면 mp4로 받아지는 화면",
       "when": [
@@ -677,12 +677,13 @@
       ],
       "notes": [
         "X가 바뀌면 잠시 안 될 수 있어요. 웹앱은 yt-dlp를 업데이트하면 풀릴 수 있어요.",
+        "예전 테스트용 앱(1.6 이하)을 쓰고 있었다면 한 번 지우고 새로 설치해 주세요. 받은 영상은 남지만 앱 안의 기록과 설정, 로그인은 지워져요.",
         "볼 권리가 있는 콘텐츠를 개인 용도로만 써 주세요."
       ],
       "downloads": [
         [
-          "폰 APK",
-          "https://github.com/Sgh1101/xx/releases/download/latest-debug/app-debug.apk"
+          "폰 APK (v1.7)",
+          "https://github.com/Sgh1101/xx/releases/download/v1.7/x-downloader-1.7.apk"
         ]
       ]
     },
