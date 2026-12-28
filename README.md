@@ -79,7 +79,7 @@
         <img src="./cards/xdownloader-card.svg" width="100%" alt="X 다운로더" />
       </a>
       <br/><br/>
-      <a href="https://github.com/Sgh1101/xx/releases/download/latest-debug/app-debug.apk">
+      <a href="https://github.com/Sgh1101/xx/releases/download/v1.7/x-downloader-1.7.apk">
         <img src="https://img.shields.io/badge/Android-APK-34C759?style=for-the-badge&logo=android&logoColor=white" alt="X Downloader APK"/>
       </a>
       <a href="https://github.com/Sgh1101/xx">
