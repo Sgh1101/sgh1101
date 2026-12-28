@@ -317,11 +317,11 @@
     {
       "slug": "talchul",
       "name": "탈출콜",
-      "en": "Escape Call · 5.3.2 공개 베타",
+      "en": "Escape Call · 5.3.3 공개 베타",
       "img": "탈출콜 홍보 그림: 폰의 모의 수신 화면과 워치의 20초 예약 화면",
       "cat": "앱",
       "status": "완성",
-      "date": "2026-12-21",
+      "date": "2026-12-28",
       "color": [
         "#2fbf8f",
         "#142e2d"
@@ -341,11 +341,12 @@
         "5.3 공개 배포판: 개인판과 따로 설치되는 공개 앱 ID와 배포 서명",
         "5.3.1: 수화기와 민트색 수신 신호를 합친 새 로고를 폰 · 워치 앱에 적용 (12/21)",
         "5.3.2: 폰 · 워치 앱 이름을 탈출콜로 바꿔 배포, 5.3.1 위에 덮어 설치 가능 (12/21)",
+        "5.3.3: 워치 시각이 폰보다 조금 빠르면 예약이 거절되던 문제 수정, 갤럭시 S24와 워치7에서 워치로 예약해 폰이 울리는 것까지 확인 (12/28)",
         "폰 · 워치 APK를 GitHub 릴리스로 배포, SHA-256 체크섬 제공",
-        "자동 시험 30개와 로그인 없이 받는 다운로드 확인"
+        "자동 시험 31개와 로그인 없이 받는 다운로드 확인"
       ],
       "todo": [
-        "실제 폰과 워치 조합에서 모든 기능 확인(제조사별 잠금 화면 제한 등)"
+        "다른 폰 · 워치 조합과 제조사별 잠금 화면에서 확인"
       ],
       "tags": [
         "Java",
@@ -353,16 +354,16 @@
         "Wear OS",
         "Data Layer"
       ],
-      "site": "https://github.com/Sgh1101/jamkkan-public/releases/tag/v5.3.2",
+      "site": "https://github.com/Sgh1101/jamkkan-public/releases/tag/v5.3.3",
       "repo": "https://github.com/Sgh1101/jamkkan-public",
       "downloads": [
         [
           "폰 APK",
-          "https://github.com/Sgh1101/jamkkan-public/releases/download/v5.3.2/talchul-5.3.2-phone.apk"
+          "https://github.com/Sgh1101/jamkkan-public/releases/download/v5.3.3/talchul-5.3.3-phone.apk"
         ],
         [
           "워치 APK",
-          "https://github.com/Sgh1101/jamkkan-public/releases/download/v5.3.2/talchul-5.3.2-wear.apk"
+          "https://github.com/Sgh1101/jamkkan-public/releases/download/v5.3.3/talchul-5.3.3-wear.apk"
         ]
       ],
       "when": [
