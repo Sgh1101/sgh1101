@@ -87,4 +87,19 @@
       </a>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/Sgh1101/chess-ai-pro">
+        <img src="./cards/chess-ai-pro.svg" width="100%" alt="Chess AI PRO" />
+      </a>
+      <br/><br/>
+      <a href="https://github.com/Sgh1101/chess-ai-pro/releases/latest/download/ChessAI-Genius-Pro-v14.0.apk">
+        <img src="https://img.shields.io/badge/Android-APK-00C471?style=for-the-badge&logo=android&logoColor=white" alt="Chess AI PRO Android APK"/>
+      </a>
+      <a href="https://github.com/Sgh1101/chess-ai-pro">
+        <img src="https://img.shields.io/badge/GitHub-Source-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Chess AI PRO Repo"/>
+      </a>
+    </td>
+    <td width="50%" align="center" valign="top"></td>
+  </tr>
 </table>

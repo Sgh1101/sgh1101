@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 268" width="860" height="268">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10131C"/>
+      <stop offset="55%" stop-color="#151926"/>
+      <stop offset="100%" stop-color="#111622"/>
+    </linearGradient>
+    <radialGradient id="blueGlow" cx="14%" cy="30%" r="54%">
+      <stop offset="0%" stop-color="#3182F6" stop-opacity="0.30"/>
+      <stop offset="55%" stop-color="#00C471" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#3182F6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="iconBg" x1="12%" y1="6%" x2="88%" y2="94%">
+      <stop offset="0%" stop-color="#4FA3FF"/>
+      <stop offset="50%" stop-color="#3182F6"/>
+      <stop offset="100%" stop-color="#144EC4"/>
+    </linearGradient>
+    <linearGradient id="ctaGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00D47E"/>
+      <stop offset="100%" stop-color="#00A862"/>
+    </linearGradient>
+    <style>
+      .font { font-family: -apple-system, BlinkMacSystemFont, 'Pretendard', 'Noto Sans KR', 'Malgun Gothic', 'Segoe UI', sans-serif; }
+    </style>
+  </defs>
+
+  <!-- Card Shell -->
+  <rect x="2" y="2" width="856" height="264" rx="22" fill="url(#cardBg)" stroke="#242E42" stroke-width="1.5"/>
+  <rect x="2" y="2" width="856" height="264" rx="22" fill="url(#blueGlow)"/>
+  <line x1="28" y1="3" x2="832" y2="3" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
+
+  <!-- Left: Chess AI Squircle Logo -->
+  <g transform="translate(34, 44)">
+    <rect x="0" y="0" width="112" height="112" rx="28" fill="url(#iconBg)"/>
+    <rect x="1" y="1" width="110" height="110" rx="27" fill="none" stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="1.5"/>
+    <!-- Subtle 2x2 board pattern -->
+    <rect x="16" y="16" width="40" height="40" rx="10" fill="#FFFFFF" fill-opacity="0.10"/>
+    <rect x="56" y="56" width="40" height="40" rx="10" fill="#FFFFFF" fill-opacity="0.10"/>
+    <!-- Crisp Chess Knight Glyph -->
+    <text x="56" y="80" text-anchor="middle" font-family="'Segoe UI Symbol', 'Apple Symbols', sans-serif" font-size="64" fill="#FFFFFF">♞</text>
+  </g>
+
+  <!-- Version Pill under logo -->
+  <g transform="translate(34, 172)">
+    <rect x="0" y="0" width="112" height="28" rx="9" fill="#1A2436" stroke="#2A3A55" stroke-width="1"/>
+    <circle cx="16" cy="14" r="4" fill="#00C471"/>
+    <text x="27" y="18.5" class="font" font-size="11.5" font-weight="700" fill="#D5E2F5">v14.0 · SF19</text>
+  </g>
+
+  <!-- Center/Right Content -->
+  <g transform="translate(174, 34)">
+    <!-- Eyebrow Pill -->
+    <rect x="0" y="0" width="244" height="24" rx="12" fill="#1A2B45" stroke="#2B4675" stroke-width="1"/>
+    <text x="12" y="16" class="font" font-size="11" font-weight="700" fill="#68A8FF">ANDROID + WINDOWS · OFFLINE 100%</text>
+
+    <!-- Title & Subtitle -->
+    <text x="0" y="56" class="font" font-size="28" font-weight="800" fill="#FFFFFF">Chess AI PRO</text>
+    <text x="192" y="55" class="font" font-size="15" font-weight="600" fill="#8EA0BC">온디바이스 Stockfish 19 실시간 분석</text>
+
+    <text x="0" y="82" class="font" font-size="13.5" fill="#A6B4C8">Toss Dark UI · 화면 자동 인식 &amp; 자동 착수 · 실물 체스판 카메라 원근 분석 지원</text>
+
+    <!-- 2x3 Feature Chips -->
+    <g transform="translate(0, 102)">
+      <rect x="0" y="0" width="186" height="32" rx="10" fill="#1C2332" stroke="#283348" stroke-width="1"/>
+      <text x="14" y="20.5" class="font" font-size="12.5" font-weight="600" fill="#E5EDF8">Stockfish 19 (3600+)</text>
+
+      <rect x="196" y="0" width="194" height="32" rx="10" fill="#1C2332" stroke="#283348" stroke-width="1"/>
+      <text x="210" y="20.5" class="font" font-size="12.5" font-weight="600" fill="#E5EDF8">실물 체스판 카메라 인식</text>
+
+      <rect x="400" y="0" width="196" height="32" rx="10" fill="#1C2332" stroke="#283348" stroke-width="1"/>
+      <text x="414" y="20.5" class="font" font-size="12.5" font-weight="600" fill="#E5EDF8">스텔스 · 블리츠 자동 착수</text>
+
+      <rect x="0" y="42" width="186" height="32" rx="10" fill="#1C2332" stroke="#283348" stroke-width="1"/>
+      <text x="14" y="62.5" class="font" font-size="12.5" font-weight="600" fill="#E5EDF8">위험 기물 레이더 경보</text>
+
+      <rect x="196" y="42" width="194" height="32" rx="10" fill="#1C2332" stroke="#283348" stroke-width="1"/>
+      <text x="210" y="62.5" class="font" font-size="12.5" font-weight="600" fill="#E5EDF8">35+ 오프닝 · 실시간 정확도</text>
+
+      <rect x="400" y="42" width="196" height="32" rx="10" fill="#1C2332" stroke="#283348" stroke-width="1"/>
+      <text x="414" y="62.5" class="font" font-size="12.5" font-weight="600" fill="#E5EDF8">한국어 음성(TTS) 코치</text>
+    </g>
+
+    <!-- Bottom CTA bar inside card -->
+    <g transform="translate(0, 192)">
+      <text x="0" y="16" class="font" font-size="12" fill="#6F809B">서버 전송 없음 · ARM64 Stockfish 19 내장 APK · Windows PC 동시 지원</text>
+      <rect x="506" y="-4" width="144" height="32" rx="10" fill="url(#ctaGrad)"/>
+      <text x="524" y="16.5" class="font" font-size="12.5" font-weight="700" fill="#FFFFFF">APK 다운로드 ↓</text>
+    </g>
+  </g>
+</svg>
