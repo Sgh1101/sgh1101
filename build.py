@@ -151,10 +151,19 @@ def paras(s):
     return "".join(f'<p class="about">{e(x)}</p>' for x in s.split("\n\n"))
 
 
+def guide(p):
+    """준비물을 얻는 방법(guide 칸: title, steps, link, note). 없으면 안 나온다."""
+    g = p.get("guide")
+    if not g:
+        return ""
+    t, u = g["link"]
+    return f'<h2 id="guide" class="gap">{e(g["title"])}</h2><ol class="steps">{li(g["steps"])}</ol><div class="links"><a class="btn pri" href="{e(safe(u))}" target="_blank" rel="noopener">{e(t)}</a></div><p class="body">{e(g["note"])}</p>'
+
+
 def how_to(p, num):
     if not p.get("steps"):
         return ""
-    return f'<section class="band"><div class="wrap read">{num("사용법")}<h2>이렇게 써요</h2><ol class="steps">{li(p["steps"])}</ol></div></section>'
+    return f'<section class="band"><div class="wrap read">{num("사용법")}<h2>이렇게 써요</h2><ol class="steps">{li(p["steps"])}</ol>{guide(p)}</div></section>'
 
 
 def detail(i, p):
@@ -166,6 +175,8 @@ def detail(i, p):
                         ("릴리스 보기" if "github.com" in p["site"] and p.get("downloads") else "사이트 열기", safe(p["site"]), False),
                         ("GitHub 보기", safe(p["repo"]), False),
                     ] if u))
+    if p.get("guide"):
+        links += f'<a class="btn" href="#guide">{e(p["guide"]["title"])}</a>'
     links = f'<div class="links">{links}</div>' if links else ""
     pic = f'<div class="wrap figure">{shot(p, False)}</div>' if p.get("img") else ""
     todo = f'<ul class="todo">{li(p["todo"])}</ul>' if p["todo"] else '<p class="none">정해진 남은 일이 없어요.</p>'
