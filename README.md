@@ -53,10 +53,10 @@
         <img src="./cards/talchul.svg" width="100%" alt="탈출 (Jamkkan)" />
       </a>
       <br/><br/>
-      <a href="https://github.com/Sgh1101/jamkkan-public/releases/download/v5.3.3/talchul-5.3.3-phone.apk">
+      <a href="https://github.com/Sgh1101/jamkkan-public/releases/download/v5.4.0/talchul-5.4.0-phone.apk">
         <img src="https://img.shields.io/badge/Phone-APK-34C759?style=for-the-badge&logo=android&logoColor=white" alt="Talchul Phone"/>
       </a>
-      <a href="https://github.com/Sgh1101/jamkkan-public/releases/download/v5.3.3/talchul-5.3.3-wear.apk">
+      <a href="https://github.com/Sgh1101/jamkkan-public/releases/download/v5.4.0/talchul-5.4.0-wear.apk">
         <img src="https://img.shields.io/badge/Wear_OS-APK-5856D6?style=for-the-badge&logo=wearos&logoColor=white" alt="Talchul Wear OS"/>
       </a>
     </td>
